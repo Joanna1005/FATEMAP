@@ -1,0 +1,543 @@
+[
+ {
+  "id": "gil",
+  "cls": "Archer",
+  "works": [
+   "fsn",
+   "fz",
+   "fgo",
+   "fsf"
+  ],
+  "name": {
+   "zh": "吉尔伽美什",
+   "tw": "吉爾伽美什",
+   "ja": "ギルガメッシュ",
+   "en": "Gilgamesh"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "enkidu",
+  "cls": "Lancer",
+  "works": [
+   "fgo",
+   "fsf"
+  ],
+  "name": {
+   "zh": "恩奇都",
+   "tw": "恩奇都",
+   "ja": "エルキドゥ",
+   "en": "Enkidu"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "artoria",
+  "cls": "Saber",
+  "works": [
+   "fsn",
+   "fz",
+   "fgo"
+  ],
+  "name": {
+   "zh": "阿尔托莉雅·潘德拉贡",
+   "tw": "阿爾托莉雅·潘德拉剛",
+   "ja": "アルトリア・ペンドラゴン",
+   "en": "Artoria Pendragon"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "iskandar",
+  "cls": "Rider",
+  "works": [
+   "fz",
+   "fgo"
+  ],
+  "name": {
+   "zh": "伊斯坎达尔",
+   "tw": "伊斯坎達爾",
+   "ja": "イスカンダル",
+   "en": "Iskandar"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "cu",
+  "cls": "Lancer",
+  "works": [
+   "fsn",
+   "fgo"
+  ],
+  "name": {
+   "zh": "库·丘林",
+   "tw": "庫·丘林",
+   "ja": "クー・フーリン",
+   "en": "Cú Chulainn"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jeanne",
+  "cls": "Ruler",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "贞德",
+   "tw": "貞德",
+   "ja": "ジャンヌ・ダルク",
+   "en": "Jeanne d’Arc"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "jalter",
+  "cls": "Avenger",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "贞德〔Alter〕",
+   "tw": "貞德〔Alter〕",
+   "ja": "ジャンヌ・ダルク〔オルタ〕",
+   "en": "Jeanne d’Arc (Alter)"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "gilles",
+  "cls": "Caster",
+  "works": [
+   "fz",
+   "fgo"
+  ],
+  "name": {
+   "zh": "吉尔·德·雷",
+   "tw": "吉爾·德·雷",
+   "ja": "ジル・ド・レェ",
+   "en": "Gilles de Rais"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "nero",
+  "cls": "Saber",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "尼禄·克劳狄乌斯",
+   "tw": "尼祿·克勞狄烏斯",
+   "ja": "ネロ・クラウディウス",
+   "en": "Nero Claudius"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "romulus",
+  "cls": "Lancer",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "罗慕路斯",
+   "tw": "羅慕路斯",
+   "ja": "ロムルス",
+   "en": "Romulus"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "mordred",
+  "cls": "Saber",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "莫德雷德",
+   "tw": "莫德雷德",
+   "ja": "モードレッド",
+   "en": "Mordred"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tesla",
+  "cls": "Archer",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "尼古拉·特斯拉",
+   "tw": "尼古拉·特斯拉",
+   "ja": "ニコラ・テスラ",
+   "en": "Nikola Tesla"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "babbage",
+  "cls": "Caster",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "查尔斯·巴贝奇",
+   "tw": "查爾斯·巴貝奇",
+   "ja": "チャールズ・バベッジ",
+   "en": "Charles Babbage"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "bedivere",
+  "cls": "Saber",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "贝狄威尔",
+   "tw": "貝狄威爾",
+   "ja": "ベディヴィエール",
+   "en": "Bedivere"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "ozy",
+  "cls": "Rider",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "奥兹曼迪亚斯",
+   "tw": "奧茲曼迪亞斯",
+   "ja": "オジマンディアス",
+   "en": "Ozymandias"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "ishtar",
+  "cls": "Archer",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "伊什塔尔",
+   "tw": "伊什塔爾",
+   "ja": "イシュタル",
+   "en": "Ishtar"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "eresh",
+  "cls": "Lancer",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "埃列什基伽尔",
+   "tw": "埃列什基伽爾",
+   "ja": "エレシュキガル",
+   "en": "Ereshkigal"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "merlin",
+  "cls": "Caster",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "梅林",
+   "tw": "梅林",
+   "ja": "マーリン",
+   "en": "Merlin"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "moriarty",
+  "cls": "Archer",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "詹姆斯·莫里亚蒂",
+   "tw": "詹姆斯·莫里亞蒂",
+   "ja": "ジェームズ・モリアーティ",
+   "en": "James Moriarty"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "musashi",
+  "cls": "Saber",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "宫本武藏",
+   "tw": "宮本武藏",
+   "ja": "宮本武蔵",
+   "en": "Miyamoto Musashi"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "okita",
+  "cls": "Saber",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "冲田总司",
+   "tw": "沖田總司",
+   "ja": "沖田総司",
+   "en": "Okita Souji"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "nobu",
+  "cls": "Archer",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "织田信长",
+   "tw": "織田信長",
+   "ja": "織田信長",
+   "en": "Oda Nobunaga"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "napoleon",
+  "cls": "Archer",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "拿破仑",
+   "tw": "拿破崙",
+   "ja": "ナポレオン",
+   "en": "Napoleon"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "ushiwaka",
+  "cls": "Rider",
+  "works": [
+   "fgo"
+  ],
+  "name": {
+   "zh": "牛若丸",
+   "tw": "牛若丸",
+   "ja": "牛若丸",
+   "en": "Ushiwakamaru"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "waver",
+  "cls": "master",
+  "works": [
+   "fz"
+  ],
+  "name": {
+   "zh": "韦伯·维尔维特",
+   "tw": "韋伯·維爾維特",
+   "ja": "ウェイバー・ベルベット",
+   "en": "Waver Velvet"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "tokiomi",
+  "cls": "master",
+  "works": [
+   "fz"
+  ],
+  "name": {
+   "zh": "远坂时臣",
+   "tw": "遠坂時臣",
+   "ja": "遠坂時臣",
+   "en": "Tokiomi Tohsaka"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "rin",
+  "cls": "master",
+  "works": [
+   "fsn"
+  ],
+  "name": {
+   "zh": "远坂凛",
+   "tw": "遠坂凜",
+   "ja": "遠坂凛",
+   "en": "Rin Tohsaka"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ },
+ {
+  "id": "kiritsugu",
+  "cls": "master",
+  "works": [
+   "fz"
+  ],
+  "name": {
+   "zh": "卫宫切嗣",
+   "tw": "衛宮切嗣",
+   "ja": "衛宮切嗣",
+   "en": "Kiritsugu Emiya"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  }
+ }
+]

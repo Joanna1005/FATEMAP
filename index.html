@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fate 圣地巡礼地图</title>
+<meta name="description" content="Fate 系列圣地巡礼地图：Fate/stay night、Fate/Zero、Fate/Grand Order、Fate/strange Fake 的现实取景地，英灵相关文物所在的博物馆与相关地点。非营利粉丝网站。">
+</head>
+<body>
+<header>
+ <h1><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M20 4c-6 7-6 13 0 17 6-4 6-10 0-17z"/><path d="M6 30c6-6 12-6 14-1M34 30c-6-6-12-6-14-1"/><path d="M12 36c4-3 12-3 16 0"/></g></svg><a href="#/" id="home"><span data-i="title">Fate 圣地巡礼地图</span><small data-i="sub"></small></a></h1>
+ <div class="hc">
+  <select id="lang" aria-label="Language">
+   <option value="zh">简体中文</option><option value="tw">繁體中文</option><option value="ja">日本語</option><option value="en">English</option>
+  </select>
+  <a id="adminLink" class="hbtn" href="#/admin" hidden data-i="editor">编辑视图</a>
+ </div>
+</header>
+<main>
+ <div id="mapwrap">
+  <div id="map"></div>
+  <div class="ov" id="ov"></div>
+  <div id="pickbar" data-i="pickHint"></div>
+ </div>
+ <aside>
+  <nav id="tabs" role="tablist"></nav>
+  <div id="panel"><p class="note">Loading…</p></div>
+ </aside>
+</main>
+<footer><span data-i="footer"></span></footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

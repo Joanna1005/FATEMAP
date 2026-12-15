@@ -1,0 +1,920 @@
+[
+ {
+  "id": "kobe_kitano",
+  "type": "pilgrim",
+  "lat": 34.7011,
+  "lng": 135.1907,
+  "works": [
+   "fsn",
+   "fz"
+  ],
+  "chars": [
+   "rin",
+   "tokiomi",
+   "gil"
+  ],
+  "name": {
+   "zh": "神户北野异人馆街",
+   "tw": "神戶北野異人館街",
+   "ja": "神戸 北野異人館街",
+   "en": "Kitano Ijinkan, Kobe"
+  },
+  "desc": {
+   "zh": "冬木市普遍被认为以神户为原型，坡道上的西洋馆一带常被视为深山町洋馆区与远坂邸的参考。",
+   "tw": "冬木市普遍被認為以神戶為原型，坡道上的西洋館一帶常被視為深山町洋館區與遠坂邸的參考。",
+   "ja": "冬木市のモデルは神戸とされ、坂の上の洋館街は深山町の洋館エリアや遠坂邸の参考と言われている。",
+   "en": "Kobe is widely seen as the model for Fuyuki; the hillside Western houses are often linked to Miyama’s mansion district and the Tohsaka house."
+  },
+  "fan": true,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "kobe_bridge",
+  "type": "pilgrim",
+  "lat": 34.6851,
+  "lng": 135.1966,
+  "works": [
+   "fz"
+  ],
+  "chars": [
+   "iskandar",
+   "waver"
+  ],
+  "name": {
+   "zh": "神户大桥",
+   "tw": "神戶大橋",
+   "ja": "神戸大橋",
+   "en": "Kobe Ohashi Bridge"
+  },
+  "desc": {
+   "zh": "常被认为是冬木大桥的原型。《Fate/Zero》中 Rider 带着韦伯登上桥拱的一幕广为人知。",
+   "tw": "常被認為是冬木大橋的原型。《Fate/Zero》中 Rider 帶著韋伯登上橋拱的一幕廣為人知。",
+   "ja": "冬木大橋のモデルとされる。『Fate/Zero』でライダーがウェイバーを連れてアーチの上に立つ場面が有名。",
+   "en": "Often cited as the model for Fuyuki Bridge; Rider taking Waver up onto the arch in Fate/Zero is a well-known scene."
+  },
+  "fan": true,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "london",
+  "type": "pilgrim",
+  "lat": 51.5007,
+  "lng": -0.1246,
+  "works": [
+   "fgo",
+   "fsn"
+  ],
+  "chars": [
+   "mordred",
+   "tesla",
+   "babbage",
+   "rin"
+  ],
+  "name": {
+   "zh": "伦敦 威斯敏斯特",
+   "tw": "倫敦 西敏",
+   "ja": "ロンドン ウェストミンスター",
+   "en": "Westminster, London"
+  },
+  "desc": {
+   "zh": "FGO 第四特异点「死界魔雾都 伦敦」（1888 年）的舞台；《Fate/stay night [UBW]》动画尾声也描绘了凛与士郎在伦敦的生活。",
+   "tw": "FGO 第四特異點「死界魔霧都市 倫敦」（1888 年）的舞台；《Fate/stay night [UBW]》動畫尾聲也描繪了凜與士郎在倫敦的生活。",
+   "ja": "FGO第四特異点「死界魔霧都市 ロンドン」（1888年）の舞台。『Fate/stay night [UBW]』アニメのエピローグでは凛と士郎のロンドンでの生活も描かれた。",
+   "en": "Setting of FGO’s fourth Singularity, London 1888; the Unlimited Blade Works anime epilogue shows Rin and Shirou living in London."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "orleans",
+  "type": "pilgrim",
+  "lat": 47.9029,
+  "lng": 1.9093,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "jeanne",
+   "jalter",
+   "gilles"
+  ],
+  "name": {
+   "zh": "奥尔良",
+   "tw": "奧爾良",
+   "ja": "オルレアン",
+   "en": "Orléans"
+  },
+  "desc": {
+   "zh": "FGO 第一特异点「邪龙百年战争 奥尔良」（1431 年）的舞台。历史上贞德于 1429 年解除了奥尔良之围。",
+   "tw": "FGO 第一特異點「邪龍百年戰爭 奧爾良」（1431 年）的舞台。歷史上貞德於 1429 年解除了奧爾良之圍。",
+   "ja": "FGO第一特異点「邪竜百年戦争 オルレアン」（1431年）の舞台。史実ではジャンヌが1429年にオルレアンの包囲を解いた。",
+   "en": "Setting of FGO’s first Singularity, Orléans 1431. Historically, Joan lifted the siege of Orléans in 1429."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "rome",
+  "type": "pilgrim",
+  "lat": 41.8902,
+  "lng": 12.4922,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "nero",
+   "romulus"
+  ],
+  "name": {
+   "zh": "罗马 斗兽场",
+   "tw": "羅馬 競技場",
+   "ja": "ローマ コロッセオ",
+   "en": "Colosseum, Rome"
+  },
+  "desc": {
+   "zh": "FGO 第二特异点「永续狂气帝国 塞普特姆」（公元 60 年）以古罗马为舞台。",
+   "tw": "FGO 第二特異點「永續瘋狂帝國 塞普特姆」（公元 60 年）以古羅馬為舞台。",
+   "ja": "FGO第二特異点「永続狂気帝国 セプテム」（西暦60年）は古代ローマが舞台。",
+   "en": "FGO’s second Singularity, Septem (AD 60), is set in ancient Rome."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "jerusalem",
+  "type": "pilgrim",
+  "lat": 31.778,
+  "lng": 35.2354,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "bedivere",
+   "artoria",
+   "ozy"
+  ],
+  "name": {
+   "zh": "耶路撒冷",
+   "tw": "耶路撒冷",
+   "ja": "エルサレム",
+   "en": "Jerusalem"
+  },
+  "desc": {
+   "zh": "FGO 第六特异点「神圣圆桌领域 卡美洛」（1273 年）的舞台。",
+   "tw": "FGO 第六特異點「神聖圓桌領域 卡美洛」（1273 年）的舞台。",
+   "ja": "FGO第六特異点「神聖円卓領域 キャメロット」（1273年）の舞台。",
+   "en": "Setting of FGO’s sixth Singularity, Camelot (1273)."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "uruk",
+  "type": "pilgrim",
+  "lat": 31.3222,
+  "lng": 45.6361,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "gil",
+   "enkidu",
+   "ishtar",
+   "eresh",
+   "merlin"
+  ],
+  "name": {
+   "zh": "乌鲁克遗址（瓦尔卡）",
+   "tw": "烏魯克遺址（瓦爾卡）",
+   "ja": "ウルク遺跡（ワルカ）",
+   "en": "Uruk (Warka)"
+  },
+  "desc": {
+   "zh": "FGO 第七特异点「绝对魔兽战线 巴比伦尼亚」（公元前 2655 年）的舞台，也是吉尔伽美什统治的城市。",
+   "tw": "FGO 第七特異點「絕對魔獸戰線 巴比倫尼亞」（公元前 2655 年）的舞台，也是吉爾伽美什統治的城市。",
+   "ja": "FGO第七特異点「絶対魔獣戦線 バビロニア」（紀元前2655年）の舞台。ギルガメッシュが治めた都市でもある。",
+   "en": "Setting of FGO’s seventh Singularity, Babylonia (2655 BC), and the city Gilgamesh ruled."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "shinjuku",
+  "type": "pilgrim",
+  "lat": 35.6938,
+  "lng": 139.7034,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "jalter",
+   "moriarty"
+  ],
+  "name": {
+   "zh": "新宿",
+   "tw": "新宿",
+   "ja": "新宿",
+   "en": "Shinjuku"
+  },
+  "desc": {
+   "zh": "FGO 亚种特异点 I「恶性隔绝魔境 新宿」（1999 年）的舞台。",
+   "tw": "FGO 亞種特異點 I「惡性隔絕魔境 新宿」（1999 年）的舞台。",
+   "ja": "FGO亜種特異点I「悪性隔絶魔境 新宿」（1999年）の舞台。",
+   "en": "Setting of FGO’s Pseudo-Singularity I, Shinjuku (1999)."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "shimousa",
+  "type": "pilgrim",
+  "lat": 35.78,
+  "lng": 140.32,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "musashi"
+  ],
+  "name": {
+   "zh": "下总国（今千叶县北部）",
+   "tw": "下總國（今千葉縣北部）",
+   "ja": "下総国（現・千葉県北部）",
+   "en": "Shimōsa Province (north Chiba)"
+  },
+  "desc": {
+   "zh": "FGO 亚种特异点 III「尸山血河舞台 下总国」（1639 年）的舞台。",
+   "tw": "FGO 亞種特異點 III「屍山血河舞台 下總國」（1639 年）的舞台。",
+   "ja": "FGO亜種特異点III「屍山血河舞台 下総国」（1639年）の舞台。",
+   "en": "Setting of FGO’s Pseudo-Singularity III, Shimōsa (1639)."
+  },
+  "fan": false,
+  "approx": true,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "snowfield",
+  "type": "pilgrim",
+  "lat": 38.5,
+  "lng": -117,
+  "works": [
+   "fsf"
+  ],
+  "chars": [
+   "gil",
+   "enkidu"
+  ],
+  "name": {
+   "zh": "内华达州沙漠（斯诺菲尔德）",
+   "tw": "內華達州沙漠（斯諾菲爾德）",
+   "ja": "ネバダ州の砂漠（スノーフィールド）",
+   "en": "Nevada desert (Snowfield)"
+  },
+  "desc": {
+   "zh": "《Fate/strange Fake》的舞台斯诺菲尔德是虚构城市，设定位于美国内华达州。",
+   "tw": "《Fate/strange Fake》的舞台斯諾菲爾德是虛構城市，設定位於美國內華達州。",
+   "ja": "『Fate/strange Fake』の舞台スノーフィールドは架空の都市で、米国ネバダ州にある設定。",
+   "en": "Snowfield, the setting of Fate/strange Fake, is a fictional city placed in Nevada, USA."
+  },
+  "fan": false,
+  "approx": true,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "british_museum",
+  "type": "museum",
+  "lat": 51.5194,
+  "lng": -0.127,
+  "works": [
+   "fgo",
+   "fz",
+   "fsf"
+  ],
+  "chars": [
+   "gil",
+   "enkidu",
+   "ishtar",
+   "eresh",
+   "ozy"
+  ],
+  "name": {
+   "zh": "大英博物馆",
+   "tw": "大英博物館",
+   "ja": "大英博物館",
+   "en": "British Museum"
+  },
+  "desc": {
+   "zh": "收藏与吉尔伽美什、恩奇都、伊什塔尔和奥兹曼迪亚斯相关的多件文物。",
+   "tw": "收藏與吉爾伽美什、恩奇都、伊什塔爾和奧茲曼迪亞斯相關的多件文物。",
+   "ja": "ギルガメッシュ、エルキドゥ、イシュタル、オジマンディアスにゆかりのある文物を所蔵。",
+   "en": "Holds artifacts tied to Gilgamesh, Enkidu, Ishtar and Ozymandias."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "science_museum",
+  "type": "museum",
+  "lat": 51.4978,
+  "lng": -0.1745,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "babbage"
+  ],
+  "name": {
+   "zh": "伦敦科学博物馆",
+   "tw": "倫敦科學博物館",
+   "ja": "ロンドン科学博物館",
+   "en": "Science Museum, London"
+  },
+  "desc": {
+   "zh": "展出依巴贝奇设计图建造的差分机。",
+   "tw": "展出依巴貝奇設計圖建造的差分機。",
+   "ja": "バベッジの設計図から作られた階差機関を展示。",
+   "en": "Shows the Difference Engine built from Babbage’s plans."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "mann",
+  "type": "museum",
+  "lat": 40.8535,
+  "lng": 14.2505,
+  "works": [
+   "fz",
+   "fgo"
+  ],
+  "chars": [
+   "iskandar"
+  ],
+  "name": {
+   "zh": "那不勒斯国家考古博物馆",
+   "tw": "拿坡里國家考古博物館",
+   "ja": "ナポリ国立考古学博物館",
+   "en": "National Archaeological Museum, Naples"
+  },
+  "desc": {
+   "zh": "收藏描绘亚历山大大帝的「亚历山大马赛克」。",
+   "tw": "收藏描繪亞歷山大大帝的「亞歷山大馬賽克」。",
+   "ja": "アレクサンドロス大王を描いた「アレクサンドロス・モザイク」を所蔵。",
+   "en": "Home of the Alexander Mosaic."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "tesla_museum",
+  "type": "museum",
+  "lat": 44.8053,
+  "lng": 20.4678,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "tesla"
+  ],
+  "name": {
+   "zh": "贝尔格莱德 尼古拉·特斯拉博物馆",
+   "tw": "貝爾格勒 尼古拉·特斯拉博物館",
+   "ja": "ベオグラード ニコラ・テスラ博物館",
+   "en": "Nikola Tesla Museum, Belgrade"
+  },
+  "desc": {
+   "zh": "收藏特斯拉的遗物、手稿与骨灰。",
+   "tw": "收藏特斯拉的遺物、手稿與骨灰。",
+   "ja": "テスラの遺品や手稿、遺灰を収める。",
+   "en": "Holds Tesla’s belongings, papers and ashes."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "invalides",
+  "type": "museum",
+  "lat": 48.855,
+  "lng": 2.3126,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "napoleon"
+  ],
+  "name": {
+   "zh": "巴黎荣军院（军事博物馆）",
+   "tw": "巴黎榮軍院（軍事博物館）",
+   "ja": "アンヴァリッド（軍事博物館）",
+   "en": "Les Invalides (Musée de l’Armée)"
+  },
+  "desc": {
+   "zh": "拿破仑长眠于此处的圆顶教堂之下。",
+   "tw": "拿破崙長眠於此處的圓頂教堂之下。",
+   "ja": "ナポレオンはここのドーム教会の下に眠る。",
+   "en": "Napoleon lies beneath the Dôme church here."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "gpo",
+  "type": "museum",
+  "lat": 53.3498,
+  "lng": -6.2603,
+  "works": [
+   "fsn",
+   "fgo"
+  ],
+  "chars": [
+   "cu"
+  ],
+  "name": {
+   "zh": "都柏林 中央邮政总局",
+   "tw": "都柏林 中央郵政總局",
+   "ja": "ダブリン 中央郵便局",
+   "en": "GPO, Dublin"
+  },
+  "desc": {
+   "zh": "大厅内陈列青铜像《库丘林之死》。",
+   "tw": "大廳內陳列青銅像《庫丘林之死》。",
+   "ja": "ホールにブロンズ像「クー・フーリンの死」がある。",
+   "en": "The bronze “Death of Cúchulainn” stands in the hall."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "glastonbury",
+  "type": "site",
+  "lat": 51.1462,
+  "lng": -2.7146,
+  "works": [
+   "fsn",
+   "fz",
+   "fgo"
+  ],
+  "chars": [
+   "artoria",
+   "bedivere",
+   "merlin"
+  ],
+  "name": {
+   "zh": "格拉斯顿伯里修道院",
+   "tw": "格拉斯頓伯里修道院",
+   "ja": "グラストンベリー修道院",
+   "en": "Glastonbury Abbey"
+  },
+  "desc": {
+   "zh": "1191 年修士们宣称在此发现亚瑟王与桂妮薇儿之墓，遗址内至今留有「亚瑟王之墓」的标记。",
+   "tw": "1191 年修士們宣稱在此發現亞瑟王與桂妮薇兒之墓，遺址內至今留有「亞瑟王之墓」的標記。",
+   "ja": "1191年に修道士たちがアーサー王とグィネヴィアの墓を発見したと主張し、今も「アーサー王の墓」の標示が残る。",
+   "en": "In 1191 the monks claimed to find the graves of Arthur and Guinevere here; a marker for “King Arthur’s tomb” remains."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "tintagel",
+  "type": "site",
+  "lat": 50.6681,
+  "lng": -4.76,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "artoria",
+   "merlin"
+  ],
+  "name": {
+   "zh": "廷塔杰尔城堡",
+   "tw": "廷塔哲城堡",
+   "ja": "ティンタジェル城",
+   "en": "Tintagel Castle"
+  },
+  "desc": {
+   "zh": "传说中亚瑟王受孕之地。",
+   "tw": "傳說中亞瑟王受孕之地。",
+   "ja": "伝説でアーサー王が身ごもられた地。",
+   "en": "Legendary place of Arthur’s conception."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "rouen",
+  "type": "site",
+  "lat": 49.4431,
+  "lng": 1.088,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "jeanne",
+   "jalter"
+  ],
+  "name": {
+   "zh": "鲁昂 老市场广场",
+   "tw": "盧昂 老市集廣場",
+   "ja": "ルーアン 旧市場広場",
+   "en": "Place du Vieux-Marché, Rouen"
+  },
+  "desc": {
+   "zh": "1431 年贞德在此被处以火刑。",
+   "tw": "1431 年貞德在此被處以火刑。",
+   "ja": "1431年、ジャンヌはここで火刑に処された。",
+   "en": "Joan of Arc was burned at the stake here in 1431."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "domus",
+  "type": "site",
+  "lat": 41.8913,
+  "lng": 12.4953,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "nero"
+  ],
+  "name": {
+   "zh": "金宫",
+   "tw": "金宮",
+   "ja": "ドムス・アウレア",
+   "en": "Domus Aurea"
+  },
+  "desc": {
+   "zh": "尼禄在公元 64 年罗马大火后兴建的宫殿。",
+   "tw": "尼祿在公元 64 年羅馬大火後興建的宮殿。",
+   "ja": "ネロが64年のローマ大火の後に建てた宮殿。",
+   "en": "Nero’s palace, built after the Great Fire of Rome in AD 64."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "pella",
+  "type": "site",
+  "lat": 40.7608,
+  "lng": 22.5242,
+  "works": [
+   "fz",
+   "fgo"
+  ],
+  "chars": [
+   "iskandar"
+  ],
+  "name": {
+   "zh": "佩拉",
+   "tw": "佩拉",
+   "ja": "ペラ",
+   "en": "Pella"
+  },
+  "desc": {
+   "zh": "马其顿王国都城，亚历山大大帝的出生地。",
+   "tw": "馬其頓王國都城，亞歷山大大帝的出生地。",
+   "ja": "マケドニア王国の都で、アレクサンドロス大王の生誕地。",
+   "en": "Capital of Macedon and birthplace of Alexander the Great."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "abusimbel",
+  "type": "site",
+  "lat": 22.3372,
+  "lng": 31.6258,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "ozy"
+  ],
+  "name": {
+   "zh": "阿布辛贝神庙",
+   "tw": "阿布辛貝神殿",
+   "ja": "アブ・シンベル神殿",
+   "en": "Abu Simbel"
+  },
+  "desc": {
+   "zh": "拉美西斯二世（奥兹曼迪亚斯）所建的岩窟神庙。",
+   "tw": "拉美西斯二世（奧茲曼迪亞斯）所建的岩窟神殿。",
+   "ja": "ラムセス2世（オジマンディアス）が建てた岩窟神殿。",
+   "en": "Rock temples built by Ramesses II (Ozymandias)."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "mibu",
+  "type": "site",
+  "lat": 34.9997,
+  "lng": 135.7432,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "okita"
+  ],
+  "name": {
+   "zh": "壬生寺",
+   "tw": "壬生寺",
+   "ja": "壬生寺",
+   "en": "Mibu-dera"
+  },
+  "desc": {
+   "zh": "新选组曾在此操练，寺内留有新选组相关史迹。",
+   "tw": "新選組曾在此操練，寺內留有新選組相關史跡。",
+   "ja": "新選組が兵法の調練を行った寺で、ゆかりの史跡が残る。",
+   "en": "The Shinsengumi drilled here; the temple keeps sites linked to them."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "honnoji",
+  "type": "site",
+  "lat": 35.0114,
+  "lng": 135.7672,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "nobu"
+  ],
+  "name": {
+   "zh": "本能寺",
+   "tw": "本能寺",
+   "ja": "本能寺",
+   "en": "Honnō-ji"
+  },
+  "desc": {
+   "zh": "1582 年织田信长在本能寺之变中身亡。现址是之后迁建的。",
+   "tw": "1582 年織田信長在本能寺之變中身亡。現址是之後遷建的。",
+   "ja": "1582年、本能寺の変で織田信長が没した。現在地は後に移転したもの。",
+   "en": "Oda Nobunaga died here in the 1582 Honnō-ji Incident; the temple was later rebuilt on this site."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "reigando",
+  "type": "site",
+  "lat": 32.803,
+  "lng": 130.6297,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "musashi"
+  ],
+  "name": {
+   "zh": "灵严洞",
+   "tw": "靈巖洞",
+   "ja": "霊巌洞",
+   "en": "Reigandō Cave"
+  },
+  "desc": {
+   "zh": "宫本武藏晚年在此写下《五轮书》。",
+   "tw": "宮本武藏晚年在此寫下《五輪書》。",
+   "ja": "宮本武蔵が晩年に『五輪書』を著した洞窟。",
+   "en": "Where Miyamoto Musashi wrote The Book of Five Rings."
+  },
+  "fan": false,
+  "approx": true,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ },
+ {
+  "id": "kurama",
+  "type": "site",
+  "lat": 35.118,
+  "lng": 135.771,
+  "works": [
+   "fgo"
+  ],
+  "chars": [
+   "ushiwaka"
+  ],
+  "name": {
+   "zh": "鞍马寺",
+   "tw": "鞍馬寺",
+   "ja": "鞍馬寺",
+   "en": "Kurama-dera"
+  },
+  "desc": {
+   "zh": "传说牛若丸（源义经）少年时在鞍马山修行。",
+   "tw": "傳說牛若丸（源義經）少年時在鞍馬山修行。",
+   "ja": "牛若丸（源義経）が少年時代に修行したと伝わる。",
+   "en": "Legend says the young Ushiwakamaru (Yoshitsune) trained here."
+  },
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": ""
+  }
+ }
+]

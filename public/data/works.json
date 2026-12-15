@@ -1,0 +1,38 @@
+[
+ {
+  "id": "fsn",
+  "name": {
+   "zh": "Fate/stay night",
+   "tw": "Fate/stay night",
+   "ja": "Fate/stay night",
+   "en": "Fate/stay night"
+  }
+ },
+ {
+  "id": "fz",
+  "name": {
+   "zh": "Fate/Zero",
+   "tw": "Fate/Zero",
+   "ja": "Fate/Zero",
+   "en": "Fate/Zero"
+  }
+ },
+ {
+  "id": "fgo",
+  "name": {
+   "zh": "Fate/Grand Order",
+   "tw": "Fate/Grand Order",
+   "ja": "Fate/Grand Order",
+   "en": "Fate/Grand Order"
+  }
+ },
+ {
+  "id": "fsf",
+  "name": {
+   "zh": "Fate/strange Fake",
+   "tw": "Fate/strange Fake",
+   "ja": "Fate/strange Fake",
+   "en": "Fate/strange Fake"
+  }
+ }
+]

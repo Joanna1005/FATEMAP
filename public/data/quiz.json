@@ -1,0 +1,422 @@
+[
+ {
+  "id": "q1",
+  "q": {
+   "zh": "《Fate/Zero》中，韦伯召唤伊斯坎达尔使用的圣遗物是？",
+   "tw": "《Fate/Zero》中，韋伯召喚伊斯坎達爾使用的聖遺物是？",
+   "ja": "『Fate/Zero』でウェイバーがイスカンダル召喚に使った聖遺物は？",
+   "en": "In Fate/Zero, what relic did Waver use to summon Iskandar?"
+  },
+  "opts": [
+   {
+    "zh": "斗篷碎片",
+    "tw": "斗篷碎片",
+    "ja": "マントの切れ端",
+    "en": "A cloak fragment"
+   },
+   {
+    "zh": "蛇蜕化石",
+    "tw": "蛇蛻化石",
+    "ja": "蛇の抜け殻の化石",
+    "en": "A snakeskin fossil"
+   },
+   {
+    "zh": "剑鞘",
+    "tw": "劍鞘",
+    "ja": "鞘",
+    "en": "A scabbard"
+   },
+   {
+    "zh": "圆桌碎片",
+    "tw": "圓桌碎片",
+    "ja": "円卓の欠片",
+    "en": "A piece of the Round Table"
+   }
+  ]
+ },
+ {
+  "id": "q2",
+  "q": {
+   "zh": "记载吉尔伽美什洪水故事的「洪水泥板」现藏于？",
+   "tw": "記載吉爾伽美什洪水故事的「洪水泥板」現藏於？",
+   "ja": "ギルガメシュ叙事詩の「洪水の粘土板」を所蔵する博物館は？",
+   "en": "Which museum holds the Flood Tablet of the Epic of Gilgamesh?"
+  },
+  "opts": [
+   {
+    "zh": "大英博物馆",
+    "tw": "大英博物館",
+    "ja": "大英博物館",
+    "en": "British Museum"
+   },
+   {
+    "zh": "卢浮宫",
+    "tw": "羅浮宮",
+    "ja": "ルーヴル美術館",
+    "en": "The Louvre"
+   },
+   {
+    "zh": "大都会艺术博物馆",
+    "tw": "大都會藝術博物館",
+    "ja": "メトロポリタン美術館",
+    "en": "The Met"
+   },
+   {
+    "zh": "佩加蒙博物馆",
+    "tw": "佩加蒙博物館",
+    "ja": "ペルガモン博物館",
+    "en": "Pergamon Museum"
+   }
+  ]
+ },
+ {
+  "id": "q3",
+  "q": {
+   "zh": "FGO 第七特异点「巴比伦尼亚」的主要舞台城市是？",
+   "tw": "FGO 第七特異點「巴比倫尼亞」的主要舞台城市是？",
+   "ja": "FGO第七特異点「バビロニア」の主な舞台となる都市は？",
+   "en": "Which city is the main stage of FGO’s seventh Singularity, Babylonia?"
+  },
+  "opts": [
+   {
+    "zh": "乌鲁克",
+    "tw": "烏魯克",
+    "ja": "ウルク",
+    "en": "Uruk"
+   },
+   {
+    "zh": "巴比伦",
+    "tw": "巴比倫",
+    "ja": "バビロン",
+    "en": "Babylon"
+   },
+   {
+    "zh": "尼尼微",
+    "tw": "尼尼微",
+    "ja": "ニネヴェ",
+    "en": "Nineveh"
+   },
+   {
+    "zh": "乌尔",
+    "tw": "烏爾",
+    "ja": "ウル",
+    "en": "Ur"
+   }
+  ]
+ },
+ {
+  "id": "q4",
+  "q": {
+   "zh": "FGO 第四特异点的舞台城市是？",
+   "tw": "FGO 第四特異點的舞台城市是？",
+   "ja": "FGO第四特異点の舞台は？",
+   "en": "Where is FGO’s fourth Singularity set?"
+  },
+  "opts": [
+   {
+    "zh": "伦敦",
+    "tw": "倫敦",
+    "ja": "ロンドン",
+    "en": "London"
+   },
+   {
+    "zh": "巴黎",
+    "tw": "巴黎",
+    "ja": "パリ",
+    "en": "Paris"
+   },
+   {
+    "zh": "罗马",
+    "tw": "羅馬",
+    "ja": "ローマ",
+    "en": "Rome"
+   },
+   {
+    "zh": "耶路撒冷",
+    "tw": "耶路撒冷",
+    "ja": "エルサレム",
+    "en": "Jerusalem"
+   }
+  ]
+ },
+ {
+  "id": "q5",
+  "q": {
+   "zh": "FGO 第一特异点「奥尔良」设定在哪一年？",
+   "tw": "FGO 第一特異點「奧爾良」設定在哪一年？",
+   "ja": "FGO第一特異点「オルレアン」の年代は？",
+   "en": "What year is FGO’s first Singularity, Orléans, set in?"
+  },
+  "opts": [
+   {
+    "zh": "1431 年",
+    "tw": "1431 年",
+    "ja": "1431年",
+    "en": "1431"
+   },
+   {
+    "zh": "1066 年",
+    "tw": "1066 年",
+    "ja": "1066年",
+    "en": "1066"
+   },
+   {
+    "zh": "1588 年",
+    "tw": "1588 年",
+    "ja": "1588年",
+    "en": "1588"
+   },
+   {
+    "zh": "1789 年",
+    "tw": "1789 年",
+    "ja": "1789年",
+    "en": "1789"
+   }
+  ]
+ },
+ {
+  "id": "q6",
+  "q": {
+   "zh": "《Fate/strange Fake》中恩奇都以哪个职阶现界？",
+   "tw": "《Fate/strange Fake》中恩奇都以哪個職階現界？",
+   "ja": "『Fate/strange Fake』でエルキドゥが召喚されたクラスは？",
+   "en": "In Fate/strange Fake, which class is Enkidu summoned as?"
+  },
+  "opts": [
+   {
+    "zh": "Lancer",
+    "tw": "Lancer",
+    "ja": "ランサー",
+    "en": "Lancer"
+   },
+   {
+    "zh": "Saber",
+    "tw": "Saber",
+    "ja": "セイバー",
+    "en": "Saber"
+   },
+   {
+    "zh": "Archer",
+    "tw": "Archer",
+    "ja": "アーチャー",
+    "en": "Archer"
+   },
+   {
+    "zh": "Caster",
+    "tw": "Caster",
+    "ja": "キャスター",
+    "en": "Caster"
+   }
+  ]
+ },
+ {
+  "id": "q7",
+  "q": {
+   "zh": "描绘亚历山大大帝的「亚历山大马赛克」收藏在哪里？",
+   "tw": "描繪亞歷山大大帝的「亞歷山大馬賽克」收藏在哪裡？",
+   "ja": "「アレクサンドロス・モザイク」を所蔵するのは？",
+   "en": "Where is the Alexander Mosaic kept?"
+  },
+  "opts": [
+   {
+    "zh": "那不勒斯国家考古博物馆",
+    "tw": "拿坡里國家考古博物館",
+    "ja": "ナポリ国立考古学博物館",
+    "en": "National Archaeological Museum, Naples"
+   },
+   {
+    "zh": "大英博物馆",
+    "tw": "大英博物館",
+    "ja": "大英博物館",
+    "en": "British Museum"
+   },
+   {
+    "zh": "雅典国家考古博物馆",
+    "tw": "雅典國家考古博物館",
+    "ja": "アテネ国立考古学博物館",
+    "en": "National Archaeological Museum, Athens"
+   },
+   {
+    "zh": "卢浮宫",
+    "tw": "羅浮宮",
+    "ja": "ルーヴル美術館",
+    "en": "The Louvre"
+   }
+  ]
+ },
+ {
+  "id": "q8",
+  "q": {
+   "zh": "1191 年，修士们宣称在哪里发现了亚瑟王之墓？",
+   "tw": "1191 年，修士們宣稱在哪裡發現了亞瑟王之墓？",
+   "ja": "1191年、修道士がアーサー王の墓を発見したと主張した場所は？",
+   "en": "Where did monks claim to find King Arthur’s grave in 1191?"
+  },
+  "opts": [
+   {
+    "zh": "格拉斯顿伯里修道院",
+    "tw": "格拉斯頓伯里修道院",
+    "ja": "グラストンベリー修道院",
+    "en": "Glastonbury Abbey"
+   },
+   {
+    "zh": "坎特伯雷大教堂",
+    "tw": "坎特伯雷大教堂",
+    "ja": "カンタベリー大聖堂",
+    "en": "Canterbury Cathedral"
+   },
+   {
+    "zh": "威斯敏斯特教堂",
+    "tw": "西敏寺",
+    "ja": "ウェストミンスター寺院",
+    "en": "Westminster Abbey"
+   },
+   {
+    "zh": "廷塔杰尔城堡",
+    "tw": "廷塔哲城堡",
+    "ja": "ティンタジェル城",
+    "en": "Tintagel Castle"
+   }
+  ]
+ },
+ {
+  "id": "q9",
+  "q": {
+   "zh": "宫本武藏在哪里写下《五轮书》？",
+   "tw": "宮本武藏在哪裡寫下《五輪書》？",
+   "ja": "宮本武蔵が『五輪書』を書いた場所は？",
+   "en": "Where did Miyamoto Musashi write The Book of Five Rings?"
+  },
+  "opts": [
+   {
+    "zh": "灵严洞",
+    "tw": "靈巖洞",
+    "ja": "霊巌洞",
+    "en": "Reigandō Cave"
+   },
+   {
+    "zh": "本能寺",
+    "tw": "本能寺",
+    "ja": "本能寺",
+    "en": "Honnō-ji"
+   },
+   {
+    "zh": "鞍马寺",
+    "tw": "鞍馬寺",
+    "ja": "鞍馬寺",
+    "en": "Kurama-dera"
+   },
+   {
+    "zh": "壬生寺",
+    "tw": "壬生寺",
+    "ja": "壬生寺",
+    "en": "Mibu-dera"
+   }
+  ]
+ },
+ {
+  "id": "q10",
+  "q": {
+   "zh": "《Fate/Zero》中远坂时臣召唤吉尔伽美什用的圣遗物是？",
+   "tw": "《Fate/Zero》中遠坂時臣召喚吉爾伽美什用的聖遺物是？",
+   "ja": "『Fate/Zero』で遠坂時臣がギルガメッシュ召喚に使った聖遺物は？",
+   "en": "In Fate/Zero, what relic did Tokiomi use to summon Gilgamesh?"
+  },
+  "opts": [
+   {
+    "zh": "世界上第一块蛇蜕化石",
+    "tw": "世界上第一塊蛇蛻化石",
+    "ja": "最初に脱皮した蛇の抜け殻の化石",
+    "en": "The first shed snakeskin, fossilised"
+   },
+   {
+    "zh": "斗篷碎片",
+    "tw": "斗篷碎片",
+    "ja": "マントの切れ端",
+    "en": "A cloak fragment"
+   },
+   {
+    "zh": "剑鞘",
+    "tw": "劍鞘",
+    "ja": "鞘",
+    "en": "A scabbard"
+   },
+   {
+    "zh": "黄金杯",
+    "tw": "黃金杯",
+    "ja": "黄金の杯",
+    "en": "A golden cup"
+   }
+  ]
+ },
+ {
+  "id": "q11",
+  "q": {
+   "zh": "拉美西斯二世像「年轻的门农」收藏于？",
+   "tw": "拉美西斯二世像「年輕的門農」收藏於？",
+   "ja": "ラムセス2世像「若きメムノン」を所蔵するのは？",
+   "en": "Where is the “Younger Memnon” statue of Ramesses II?"
+  },
+  "opts": [
+   {
+    "zh": "大英博物馆",
+    "tw": "大英博物館",
+    "ja": "大英博物館",
+    "en": "British Museum"
+   },
+   {
+    "zh": "埃及博物馆（开罗）",
+    "tw": "埃及博物館（開羅）",
+    "ja": "エジプト考古学博物館（カイロ）",
+    "en": "Egyptian Museum, Cairo"
+   },
+   {
+    "zh": "卢浮宫",
+    "tw": "羅浮宮",
+    "ja": "ルーヴル美術館",
+    "en": "The Louvre"
+   },
+   {
+    "zh": "柏林新博物馆",
+    "tw": "柏林新博物館",
+    "ja": "ベルリン新博物館",
+    "en": "Neues Museum, Berlin"
+   }
+  ]
+ },
+ {
+  "id": "q12",
+  "q": {
+   "zh": "冬木市普遍被认为以哪座城市为原型？",
+   "tw": "冬木市普遍被認為以哪座城市為原型？",
+   "ja": "冬木市のモデルとされる都市は？",
+   "en": "Which city is widely seen as the model for Fuyuki?"
+  },
+  "opts": [
+   {
+    "zh": "神户",
+    "tw": "神戶",
+    "ja": "神戸",
+    "en": "Kobe"
+   },
+   {
+    "zh": "横滨",
+    "tw": "橫濱",
+    "ja": "横浜",
+    "en": "Yokohama"
+   },
+   {
+    "zh": "长崎",
+    "tw": "長崎",
+    "ja": "長崎",
+    "en": "Nagasaki"
+   },
+   {
+    "zh": "函馆",
+    "tw": "函館",
+    "ja": "函館",
+    "en": "Hakodate"
+   }
+  ]
+ }
+]

@@ -1,0 +1,338 @@
+{
+ "title": {
+  "zh": "Fate 圣地巡礼地图",
+  "tw": "Fate 聖地巡禮地圖",
+  "ja": "Fate 聖地巡礼マップ",
+  "en": "Fate pilgrimage map"
+ },
+ "sub": {
+  "zh": "取景地 · 圣遗物博物馆 · 英灵相关地点",
+  "tw": "取景地 · 聖遺物博物館 · 英靈相關地點",
+  "ja": "舞台 · 聖遺物の博物館 · 英霊ゆかりの地",
+  "en": "Real locations · relic museums · servant sites"
+ },
+ "viewer": {
+  "zh": "访客视图",
+  "tw": "訪客視圖",
+  "ja": "閲覧ビュー",
+  "en": "Visitor view"
+ },
+ "editor": {
+  "zh": "编辑视图",
+  "tw": "編輯視圖",
+  "ja": "編集ビュー",
+  "en": "Editor view"
+ },
+ "pilgrim": {
+  "zh": "巡礼地",
+  "tw": "巡禮地",
+  "ja": "聖地",
+  "en": "Pilgrimage spot"
+ },
+ "museum": {
+  "zh": "博物馆",
+  "tw": "博物館",
+  "ja": "博物館",
+  "en": "Museum"
+ },
+ "site": {
+  "zh": "英灵相关地点",
+  "tw": "英靈相關地點",
+  "ja": "英霊ゆかりの地",
+  "en": "Servant site"
+ },
+ "all": {
+  "zh": "全部作品",
+  "tw": "全部作品",
+  "ja": "全作品",
+  "en": "All works"
+ },
+ "tDetail": {
+  "zh": "详情",
+  "tw": "詳情",
+  "ja": "詳細",
+  "en": "Details"
+ },
+ "tSearch": {
+  "zh": "检索",
+  "tw": "檢索",
+  "ja": "検索",
+  "en": "Search"
+ },
+ "tQuiz": {
+  "zh": "每日测验",
+  "tw": "每日測驗",
+  "ja": "デイリークイズ",
+  "en": "Daily quiz"
+ },
+ "tFavs": {
+  "zh": "收藏",
+  "tw": "收藏",
+  "ja": "お気に入り",
+  "en": "Saved"
+ },
+ "tEdit": {
+  "zh": "管理",
+  "tw": "管理",
+  "ja": "管理",
+  "en": "Manage"
+ },
+ "searchPh": {
+  "zh": "搜索博物馆、作品、人物、圣遗物…",
+  "tw": "搜尋博物館、作品、人物、聖遺物…",
+  "ja": "博物館・作品・人物・聖遺物を検索…",
+  "en": "Search museums, works, characters, relics…"
+ },
+ "gPlaces": {
+  "zh": "地点与博物馆",
+  "tw": "地點與博物館",
+  "ja": "スポット・博物館",
+  "en": "Places & museums"
+ },
+ "gChars": {
+  "zh": "人物",
+  "tw": "人物",
+  "ja": "人物",
+  "en": "Characters"
+ },
+ "gWorks": {
+  "zh": "作品",
+  "tw": "作品",
+  "ja": "作品",
+  "en": "Works"
+ },
+ "gRelics": {
+  "zh": "圣遗物与文物",
+  "tw": "聖遺物與文物",
+  "ja": "聖遺物・文物",
+  "en": "Relics & artifacts"
+ },
+ "none": {
+  "zh": "没有找到相关内容",
+  "tw": "沒有找到相關內容",
+  "ja": "該当する項目がありません",
+  "en": "Nothing found"
+ },
+ "searchHint": {
+  "zh": "试试：大英博物馆、Fate/Zero、吉尔伽美什、剑鞘",
+  "tw": "試試：大英博物館、Fate/Zero、吉爾伽美什、劍鞘",
+  "ja": "例：大英博物館、Fate/Zero、ギルガメッシュ、鞘",
+  "en": "Try: British Museum, Fate/Zero, Gilgamesh, scabbard"
+ },
+ "animeImg": {
+  "zh": "动画场景",
+  "tw": "動畫場景",
+  "ja": "アニメの場面",
+  "en": "Anime scene"
+ },
+ "realImg": {
+  "zh": "现实照片",
+  "tw": "現實照片",
+  "ja": "現地の写真",
+  "en": "Real photo"
+ },
+ "pending": {
+  "zh": "图片待上传",
+  "tw": "圖片待上傳",
+  "ja": "画像は未登録",
+  "en": "No image yet"
+ },
+ "fan": {
+  "zh": "据粉丝考证，非官方确认",
+  "tw": "據粉絲考證，非官方確認",
+  "ja": "ファンの考察によるもので、公式発表ではありません",
+  "en": "Fan research, not officially confirmed"
+ },
+ "approx": {
+  "zh": "坐标为示意位置",
+  "tw": "座標為示意位置",
+  "ja": "座標はおおよその位置",
+  "en": "Approximate location"
+ },
+ "works": {
+  "zh": "作品",
+  "tw": "作品",
+  "ja": "作品",
+  "en": "Works"
+ },
+ "chars": {
+  "zh": "出场人物",
+  "tw": "出場人物",
+  "ja": "登場人物",
+  "en": "Characters"
+ },
+ "relicsHere": {
+  "zh": "馆藏 / 相关文物",
+  "tw": "館藏 / 相關文物",
+  "ja": "所蔵・関連する文物",
+  "en": "Artifacts here"
+ },
+ "places": {
+  "zh": "相关地点",
+  "tw": "相關地點",
+  "ja": "ゆかりの地",
+  "en": "Related places"
+ },
+ "relics": {
+  "zh": "圣遗物与文物",
+  "tw": "聖遺物與文物",
+  "ja": "聖遺物・文物",
+  "en": "Relics & artifacts"
+ },
+ "where": {
+  "zh": "所在地",
+  "tw": "所在地",
+  "ja": "所在",
+  "en": "Location"
+ },
+ "noPlace": {
+  "zh": "作品中的虚构物品，现实中无收藏地",
+  "tw": "作品中的虛構物品，現實中無收藏地",
+  "ja": "作中の架空の品で、現実の所蔵先はありません",
+  "en": "Fictional item; not held anywhere real"
+ },
+ "real": {
+  "zh": "现实文物",
+  "tw": "現實文物",
+  "ja": "実在の文物",
+  "en": "Real artifact"
+ },
+ "lore": {
+  "zh": "作品设定",
+  "tw": "作品設定",
+  "ja": "作中設定",
+  "en": "In-story catalyst"
+ },
+ "master": {
+  "zh": "御主",
+  "tw": "御主",
+  "ja": "マスター",
+  "en": "Master"
+ },
+ "hint": {
+  "zh": "点击地图上的标记查看详情。",
+  "tw": "點擊地圖上的標記查看詳情。",
+  "ja": "地図上のマーカーをクリックすると詳細が表示されます。",
+  "en": "Click a marker on the map to see details."
+ },
+ "quizH": {
+  "zh": "今日小测验",
+  "tw": "今日小測驗",
+  "ja": "今日のクイズ",
+  "en": "Today’s quiz"
+ },
+ "score": {
+  "zh": "今日得分",
+  "tw": "今日得分",
+  "ja": "今日のスコア",
+  "en": "Today’s score"
+ },
+ "done": {
+  "zh": "今天的题目已完成，明天会换新题。",
+  "tw": "今天的題目已完成，明天會換新題。",
+  "ja": "今日の問題は終了です。明日また新しい問題が出ます。",
+  "en": "All done for today. New questions tomorrow."
+ },
+ "favEmpty": {
+  "zh": "还没有收藏。点击详情页右上角的星标即可收藏英灵、地点或圣遗物。",
+  "tw": "還沒有收藏。點擊詳情頁右上角的星標即可收藏英靈、地點或聖遺物。",
+  "ja": "お気に入りはまだありません。詳細画面の右上の星で英霊・スポット・聖遺物を保存できます。",
+  "en": "Nothing saved yet. Use the star on any servant, place or relic."
+ },
+ "favNote": {
+  "zh": "收藏保存在本浏览器中。",
+  "tw": "收藏保存在本瀏覽器中。",
+  "ja": "お気に入りはこのブラウザに保存されます。",
+  "en": "Saved items stay in this browser."
+ },
+ "save": {
+  "zh": "保存",
+  "tw": "儲存",
+  "ja": "保存",
+  "en": "Save"
+ },
+ "del": {
+  "zh": "删除",
+  "tw": "刪除",
+  "ja": "削除",
+  "en": "Delete"
+ },
+ "delC": {
+  "zh": "再点一次确认删除",
+  "tw": "再點一次確認刪除",
+  "ja": "もう一度押すと削除",
+  "en": "Click again to delete"
+ },
+ "back": {
+  "zh": "返回",
+  "tw": "返回",
+  "ja": "戻る",
+  "en": "Back"
+ },
+ "name": {
+  "zh": "名称",
+  "tw": "名稱",
+  "ja": "名称",
+  "en": "Name"
+ },
+ "desc": {
+  "zh": "说明",
+  "tw": "說明",
+  "ja": "説明",
+  "en": "Description"
+ },
+ "type": {
+  "zh": "类型",
+  "tw": "類型",
+  "ja": "種類",
+  "en": "Type"
+ },
+ "lat": {
+  "zh": "纬度",
+  "tw": "緯度",
+  "ja": "緯度",
+  "en": "Latitude"
+ },
+ "lng": {
+  "zh": "经度",
+  "tw": "經度",
+  "ja": "経度",
+  "en": "Longitude"
+ },
+ "pick": {
+  "zh": "在地图上点选位置",
+  "tw": "在地圖上點選位置",
+  "ja": "地図上で位置を選ぶ",
+  "en": "Pick on map"
+ },
+ "pickHint": {
+  "zh": "点击地图设置坐标",
+  "tw": "點擊地圖設定座標",
+  "ja": "地図をクリックして座標を設定",
+  "en": "Click the map to set the location"
+ },
+ "fanCk": {
+  "zh": "粉丝考证（非官方）",
+  "tw": "粉絲考證（非官方）",
+  "ja": "ファン考察（非公式）",
+  "en": "Fan research (unofficial)"
+ },
+ "approxCk": {
+  "zh": "坐标为示意",
+  "tw": "座標為示意",
+  "ja": "座標はおおよそ",
+  "en": "Approximate coordinates"
+ },
+ "saved": {
+  "zh": "已保存",
+  "tw": "已儲存",
+  "ja": "保存しました",
+  "en": "Saved"
+ },
+ "allPlaces": {
+  "zh": "全部地点",
+  "tw": "全部地點",
+  "ja": "全スポット",
+  "en": "All places"
+ }
+}
