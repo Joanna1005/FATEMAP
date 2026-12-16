@@ -10,6 +10,7 @@ export const SCHEMA = {
   places: [
     { key: 'id', type: 'id' },
     { key: 'type', type: 'select', label: 'type', options: ['pilgrim', 'museum', 'site'], optLabel: true },
+    { key: 'subtype', type: 'select', label: 'subtype', options: ['building', 'ruins', 'tomb', 'grotto', 'modern', 'other'], optPrefix: 'sub_', onlySite: true },
     { key: 'name', type: 'i18n', label: 'name', req: true },
     { key: 'desc', type: 'i18nArea', label: 'desc' },
     { key: 'lat', type: 'latlng' },
@@ -19,6 +20,9 @@ export const SCHEMA = {
     { key: 'approx', type: 'bool', label: 'approxCk' },
     { key: 'img.anime', type: 'image', label: 'animeImg', credit: 'credit.anime', creditLabel: 'creditA' },
     { key: 'img.real', type: 'image', label: 'realImg', credit: 'credit.real', creditLabel: 'creditR' },
+    { key: 'img.art', type: 'image', label: 'art', credit: 'credit.art', creditLabel: 'creditArt', note: 'artNote' },
+    { key: 'model3d', type: 'url', label: 'model3dField' },
+    { key: 'links', type: 'links', label: 'linksField', note: 'linksNote' },
   ],
   relics: [
     { key: 'id', type: 'id' },
@@ -28,6 +32,9 @@ export const SCHEMA = {
     { key: 'place', type: 'ref', label: 'place', ref: 'places' },
     { key: 'chars', type: 'refs', label: 'chars', ref: 'characters' },
     { key: 'works', type: 'refs', label: 'works', ref: 'works' },
+    { key: 'img.art', type: 'image', label: 'art', credit: 'credit.art', creditLabel: 'creditArt', note: 'artNote' },
+    { key: 'model3d', type: 'url', label: 'model3dField' },
+    { key: 'links', type: 'links', label: 'linksField', note: 'linksNote' },
   ],
   characters: [
     { key: 'id', type: 'id' },
@@ -49,6 +56,13 @@ export const SCHEMA = {
 const COLL_LABEL = { places: 'cPlaces', relics: 'cRelics', characters: 'cCharacters', works: 'cWorks', quiz: 'cQuiz' };
 const I18N0 = () => ({ zh: '', tw: '', ja: '', en: '' });
 
+// "Title | https://…" per line; a bare URL is fine too (the title then falls back to the host name)
+function parseLinks(text) {
+  return text.split('\n').map((line) => line.trim()).filter(Boolean).map((line) => {
+    const i = line.lastIndexOf('|');
+    return i < 0 ? { title: '', url: line } : { title: line.slice(0, i).trim(), url: line.slice(i + 1).trim() };
+  });
+}
 const getPath = (o, k) => k.split('.').reduce((a, p) => (a == null ? a : a[p]), o);
 function setPath(o, k, v) { const ps = k.split('.'); let a = o; for (const p of ps.slice(0, -1)) a = a[p] ??= {}; a[ps.at(-1)] = v; }
 
@@ -57,13 +71,15 @@ function blank(coll, center) {
   for (const f of SCHEMA[coll]) {
     if (f.type === 'id') o.id = '';
     else if (f.type === 'i18n' || f.type === 'i18nArea') o[f.key] = I18N0();
-    else if (f.type === 'select') o[f.key] = f.options[0];
+    else if (f.type === 'select') o[f.key] = f.onlySite ? undefined : f.options[0];
     else if (f.type === 'refs') o[f.key] = [];
     else if (f.type === 'ref') o[f.key] = null;
     else if (f.type === 'bool') o[f.key] = false;
     else if (f.type === 'latlng') { o.lat = center[0]; o.lng = center[1]; }
     else if (f.type === 'image') { setPath(o, f.key, ''); setPath(o, f.credit, ''); }
     else if (f.type === 'opts4') o.opts = [I18N0(), I18N0(), I18N0(), I18N0()];
+    else if (f.type === 'url') o[f.key] = '';
+    else if (f.type === 'links') o[f.key] = [];
   }
   return o;
 }
@@ -132,8 +148,14 @@ export function createAdmin(app) {
     switch (f.type) {
       case 'id':
         return `<label for="fld_id">${esc(tr('id'))}</label><input type="text" id="fld_id" value="${esc(o.id)}" ${st.isNew ? '' : 'readonly'} pattern="[a-z0-9_\\-]+" autocomplete="off">`;
-      case 'select':
-        return `${lab(f.label, id)}<select id="${id}">${f.options.map((v) => `<option value="${esc(v)}" ${o[f.key] === v ? 'selected' : ''}>${esc(f.optLabel || v === 'master' ? tr(v) : v)}</option>`).join('')}</select>`;
+      case 'select': {
+        const sel = `${lab(f.label, id)}<select id="${id}">${f.options.map((v) => `<option value="${esc(v)}" ${(o[f.key] ?? (f.onlySite ? 'other' : '')) === v ? 'selected' : ''}>${esc(f.optPrefix ? tr(f.optPrefix + v) : f.optLabel || v === 'master' ? tr(v) : v)}</option>`).join('')}</select>`;
+        return f.onlySite ? `<div id="wrap_subtype" ${o.type === 'site' ? '' : 'hidden'}>${sel}<p class="note">${esc(tr('subtypeNote'))}</p></div>` : sel;
+      }
+      case 'url':
+        return `${lab(f.label, id)}<input type="url" id="${id}" value="${esc(o[f.key] || '')}" placeholder="https://" autocomplete="off">`;
+      case 'links':
+        return `${lab(f.label, id)}<textarea id="${id}" placeholder="British Museum | https://www.britishmuseum.org/">${esc((o[f.key] || []).map((l) => `${l.title} | ${l.url}`).join('\n'))}</textarea>${f.note ? `<p class="note">${esc(tr(f.note))}</p>` : ''}`;
       case 'i18n': case 'i18nArea':
         return `<fieldset><legend>${esc(tr(f.label))}${f.req ? ' *' : ''}</legend><div class="g2">${LANGS.map(([l, s]) => `<div><label for="${id}_${l}">${s}</label>${f.type === 'i18n' ? `<input type="text" id="${id}_${l}" value="${esc(o[f.key]?.[l])}">` : `<textarea id="${id}_${l}">${esc(o[f.key]?.[l])}</textarea>`}</div>`).join('')}</div></fieldset>`;
       case 'latlng':
@@ -149,7 +171,7 @@ export function createAdmin(app) {
         return `<fieldset><legend>${esc(tr(f.label))}</legend><div class="imgs one"><figure><div class="fr">${src ? `<img src="${esc(src)}" alt="">` : esc(tr('pending'))}</div></figure></div>
         <label for="${id}">${esc(tr('upload'))}</label><input type="file" id="${id}" accept="image/*" data-img="${f.key}">
         ${v ? `<div class="bar"><button type="button" class="btn o" data-a="rmimg" data-k="${f.key}">${esc(tr('removeImg'))}</button></div>` : ''}
-        <label for="${id}_c">${esc(tr(f.creditLabel))}</label><input type="text" id="${id}_c" value="${esc(getPath(o, f.credit))}"></fieldset>`;
+        <label for="${id}_c">${esc(tr(f.creditLabel))}</label><input type="text" id="${id}_c" value="${esc(getPath(o, f.credit))}">${f.note ? `<p class="note">${esc(tr(f.note))}</p>` : ''}</fieldset>`;
       }
       case 'opts4':
         return o.opts.map((op, i) => `<fieldset><legend>${esc(tr(i === 0 ? 'optRight' : 'optWrong'))}${i ? ` ${i}` : ''} *</legend><div class="g2">${LANGS.map(([l, s]) => `<div><label for="fld_o${i}_${l}">${s}</label><input type="text" id="fld_o${i}_${l}" value="${esc(op[l])}"></div>`).join('')}</div></fieldset>`).join('');
@@ -170,7 +192,9 @@ export function createAdmin(app) {
     for (const f of SCHEMA[st.coll]) {
       const id = `fld_${f.key.replace('.', '_')}`;
       if (f.type === 'id') o.id = g('fld_id').value.trim();
-      else if (f.type === 'select') o[f.key] = g(id).value;
+      else if (f.type === 'select') { if (f.onlySite && o.type !== 'site') delete o[f.key]; else o[f.key] = g(id).value; }
+      else if (f.type === 'url') o[f.key] = g(id).value.trim();
+      else if (f.type === 'links') o[f.key] = parseLinks(g(id).value);
       else if (f.type === 'i18n' || f.type === 'i18nArea') { o[f.key] = {}; for (const [l] of LANGS) o[f.key][l] = g(`${id}_${l}`).value.trim(); }
       else if (f.type === 'latlng') { o.lat = parseFloat(g('fld_lat').value); o.lng = parseFloat(g('fld_lng').value); }
       else if (f.type === 'refs') o[f.key] = [...document.querySelectorAll(`input[name="${id}"]:checked`)].map((i) => i.value);
@@ -188,6 +212,8 @@ export function createAdmin(app) {
       if (f.req && !Object.values(o[f.key] || {}).some(Boolean)) errs.push(tr(f.label));
       if (f.type === 'latlng' && !(Math.abs(o.lat) <= 90 && Math.abs(o.lng) <= 180)) errs.push(`${tr('lat')} / ${tr('lng')}`);
       if (f.type === 'opts4' && o.opts.some((op) => !Object.values(op).some(Boolean))) errs.push(tr('optWrong'));
+      if (f.type === 'url' && o[f.key] && !/^https?:\/\/\S+$/i.test(o[f.key])) errs.push(`${tr(f.label)}: ${tr('badLink')}`);
+      if (f.type === 'links' && o[f.key].some((l) => !/^https?:\/\/\S+$/i.test(l.url))) errs.push(`${tr('links')}: ${tr('badLink')}`);
     }
     return errs;
   }
@@ -290,6 +316,7 @@ export function createAdmin(app) {
     }
   });
   app.panel.addEventListener('change', async (e) => {
+    if (app.isAdmin() && e.target.id === 'fld_type') { const w = document.getElementById('wrap_subtype'); if (w) w.hidden = e.target.value !== 'site'; }
     const key = e.target.dataset?.img;
     if (!app.isAdmin() || !key) return;
     const file = e.target.files[0]; if (!file) return;

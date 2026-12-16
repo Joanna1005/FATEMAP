@@ -30,10 +30,10 @@
   "en": "Pilgrimage spot"
  },
  "museum": {
-  "zh": "博物馆",
-  "tw": "博物館",
-  "ja": "博物館",
-  "en": "Museum"
+  "zh": "圣遗物寄存处",
+  "tw": "聖遺物寄存處",
+  "ja": "聖遺物の保管所",
+  "en": "Relic repository"
  },
  "site": {
   "zh": "英灵相关地点",
@@ -84,10 +84,10 @@
   "en": "Search museums, works, characters, relics…"
  },
  "gPlaces": {
-  "zh": "地点与博物馆",
-  "tw": "地點與博物館",
-  "ja": "スポット・博物館",
-  "en": "Places & museums"
+  "zh": "地点与圣遗物寄存处",
+  "tw": "地點與聖遺物寄存處",
+  "ja": "スポット・聖遺物の保管所",
+  "en": "Places & relic repositories"
  },
  "gChars": {
   "zh": "人物",

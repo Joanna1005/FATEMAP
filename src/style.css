@@ -113,3 +113,42 @@ figcaption{font-size:13px;color:var(--mute);margin-top:4px}
 }
 @media(max-width:480px){.g2{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ---------- v1.1: back button, site categories, map card, illustrations, links ---------- */
+.back{display:inline-flex;align-items:center;gap:6px;min-height:40px;margin:-6px 0 8px;padding:0 12px 0 8px;border:1px solid var(--line);border-radius:20px;background:none;font-size:14px;color:var(--mute);max-width:100%}
+.back:hover{color:var(--ink);border-color:var(--ink)}
+.subs{flex-basis:100%;display:flex;flex-wrap:wrap;gap:4px;padding-left:4px}
+.chip.s{min-height:30px;font-size:13px;padding:2px 10px;border-color:var(--gold)}
+.chip.s[aria-pressed=true]{background:var(--gold);color:#fff;border-color:var(--gold)}
+.badge.sub{background:none;color:var(--gold);border:1px solid var(--gold)}
+.badge.cnt{background:none;color:var(--steel);border:1px solid var(--steel)}
+.code{font:12px/1.5 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;color:var(--mute);margin:0 0 6px}
+/* illustration frame: line art on a dark grid with corner brackets */
+.art{position:relative;flex:none;width:132px;aspect-ratio:1;background:#121417;color:#ece6e2;
+ background-image:linear-gradient(#ffffff10 1px,transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px);background-size:16px 16px;display:grid;place-items:center;padding:12px}
+.art svg,.art img{width:100%;height:100%;object-fit:contain;display:block}
+.art .cb{position:absolute;width:14px;height:14px;border:2px solid #ff5a6e}
+.art .tl{top:5px;left:5px;border-right:0;border-bottom:0}.art .br{right:5px;bottom:5px;border-left:0;border-top:0}
+.art.big{width:150px}
+.akd{display:flex;gap:14px;align-items:flex-start;margin:4px 0 14px}
+.akd>div:last-child{flex:1}
+.m3d{display:inline-flex;align-items:center;text-decoration:none;margin:4px 0 8px}
+.row.ext b{color:var(--steel)}
+/* Leaflet card */
+.akpop .leaflet-popup-content-wrapper{background:var(--card);color:var(--ink);border-radius:0;padding:0;box-shadow:0 8px 28px #0005;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%)}
+.akpop .leaflet-popup-content{margin:0;width:auto!important;font-size:14px;line-height:1.45}
+.akpop .leaflet-popup-tip{background:var(--card)}
+.akpop a.leaflet-popup-close-button{color:#ece6e2;top:4px;right:20px;width:28px;height:28px;font-size:22px;z-index:2}
+.ak{display:flex;width:min(420px,calc(100vw - 72px));border-top:3px solid var(--red)}
+.ak .art{width:132px;align-self:stretch;aspect-ratio:auto;min-height:150px}
+.akb{padding:10px 14px 12px;flex:1;min-width:0}
+.akb h4{font:700 20px/1.15 var(--serif);margin:0 24px 6px 0}
+.akb .bdg{margin-bottom:8px}
+.akb .ph{aspect-ratio:16/9;overflow:hidden;border-radius:4px;margin-bottom:8px;border:1px solid var(--line)}
+.akb .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.akb .tags{margin-bottom:8px}.akb .tag{min-height:28px;font-size:13px;padding:2px 10px}
+.akb .go{display:inline-flex;align-items:center;min-height:38px;text-decoration:none;color:var(--bg)!important}
+.akb .note{margin:6px 0 0;font-size:12px}
+.f input[type=url]{width:100%;font-size:16px;min-height:42px;border:1px solid var(--line);border-radius:6px;padding:6px 10px;background:var(--bg);color:var(--ink)}
+@media(max-width:600px){.subs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}.subs .chip{flex:none}}
+@media(max-width:480px){.akb .note,.akb .code{display:none}.ak .art{width:96px}.akd .art.big{width:110px}.akb h4{font-size:18px}}

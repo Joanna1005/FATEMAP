@@ -22,6 +22,14 @@ for (const p of d.places) {
   ref('places', p, 'works', 'works'); ref('places', p, 'chars', 'characters');
   for (const k of ['anime', 'real']) if (p.img?.[k] && !existsSync(new URL(`../public/${p.img[k]}`, import.meta.url))) errors.push(`places/${p.id}: image not found ${p.img[k]}`);
 }
+const SUBTYPES = ['building', 'ruins', 'tomb', 'grotto', 'modern', 'other'];
+const url = (u) => /^https?:\/\/\S+$/i.test(u);
+for (const [c, list] of [['places', d.places], ['relics', d.relics]]) for (const o of list) {
+  if (o.model3d && !url(o.model3d)) errors.push(`${c}/${o.id}: bad 3D model link`);
+  for (const l of o.links || []) if (!url(l.url)) errors.push(`${c}/${o.id}: bad link "${l.url}"`);
+  if (o.img?.art && !existsSync(new URL(`../public/${o.img.art}`, import.meta.url))) errors.push(`${c}/${o.id}: image not found ${o.img.art}`);
+}
+for (const p of d.places) if (p.type === 'site' && p.subtype && !SUBTYPES.includes(p.subtype)) errors.push(`places/${p.id}: bad subtype "${p.subtype}"`);
 for (const r of d.relics) { ref('relics', r, 'place', 'places'); ref('relics', r, 'chars', 'characters'); ref('relics', r, 'works', 'works'); }
 for (const c of d.characters) ref('characters', c, 'works', 'works');
 for (const q of d.quiz) if (q.opts?.length !== 4) errors.push(`quiz/${q.id}: needs 4 options`);

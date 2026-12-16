@@ -38,7 +38,7 @@ function icon(type, on) {
   });
 }
 
-export function createMap(el, { onSelect, onPick, getLang, tr }) {
+export function createMap(el, { onSelect, onOpen, popup, usePopup, onPick, getLang, tr }) {
   const map = L.map(el, { worldCopyJump: true, zoomControl: true, minZoom: 2 }).setView([35, 60], 2);
   let base = null, baseKey = null;
   const choices = () => (TIANDITU_KEY ? ['tdt', 'osm'] : ['osm']);
@@ -52,20 +52,35 @@ export function createMap(el, { onSelect, onPick, getLang, tr }) {
 
   const group = L.layerGroup().addTo(map);
   const markers = new Map();
-  let picking = false, selected = null, items = [];
+  let picking = false, selected = null, items = [], popupId = null, redrawing = false;
 
+  // a standalone popup (not bound to the marker), so the second click of a double click doesn't toggle it shut
+  function openPopup(p, m, pan) {
+    popupId = p.id;
+    // keep the card clear of the filter chips that sit over the top of the map
+    const top = (document.getElementById('ov')?.offsetHeight || 0) + 16;
+    L.popup({ className: 'akpop', maxWidth: 460, minWidth: 240, autoPan: pan, autoPanPaddingTopLeft: [16, top], autoPanPaddingBottomRight: [16, 16], offset: [0, -6] })
+      .setLatLng(m.getLatLng()).setContent(popup(p)).openOn(map);
+  }
   function draw(list, sel) {
     items = list; selected = sel;
-    group.clearLayers(); markers.clear();
+    redrawing = true; map.closePopup(); group.clearLayers(); markers.clear(); redrawing = false;
     const lang = getLang();
     for (const p of list) {
       const on = p.id === sel;
       const m = L.marker([p.lat, p.lng], { icon: icon(p.type, on), zIndexOffset: on ? 1000 : 0, keyboard: true, title: p.name[lang] || p.name.zh });
       m.bindTooltip(esc(p.name[lang] || p.name.zh), { direction: 'right', permanent: on, className: 'tip' });
-      m.on('click', () => { if (!picking) onSelect(p.id); });
+      // visitor view: one click shows the card, a double click (or the card's button) opens the details
+      m.on('click', () => { if (picking) return; if (usePopup()) openPopup(p, m, true); else onSelect(p.id); });
+      m.on('dblclick', () => { if (!picking && usePopup()) onOpen(p.id); });
+      m.on('keypress', (e) => { if (e.originalEvent.key === 'Enter' && usePopup()) onOpen(p.id); });
       m.addTo(group); markers.set(p.id, m);
     }
+    // keep an open card open across re-renders (language change, filters, opening details)
+    if (popupId && usePopup() && markers.has(popupId)) openPopup(list.find((p) => p.id === popupId), markers.get(popupId), false);
+    else popupId = null;
   }
+  map.on('popupclose', () => { if (!redrawing) popupId = null; });
   map.on('click', (e) => {
     if (!picking) return;
     picking = false; el.parentElement.classList.remove('picking');

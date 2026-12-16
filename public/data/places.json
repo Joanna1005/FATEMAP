@@ -29,12 +29,16 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "kobe_bridge",
@@ -64,12 +68,16 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "london",
@@ -102,12 +110,16 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "orleans",
@@ -138,12 +150,16 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "rome",
@@ -173,12 +189,16 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "jerusalem",
@@ -209,12 +229,16 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "uruk",
@@ -247,12 +271,16 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "shinjuku",
@@ -282,12 +310,16 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "shimousa",
@@ -316,12 +348,16 @@
   "approx": true,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "snowfield",
@@ -351,12 +387,16 @@
   "approx": true,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "british_museum",
@@ -391,12 +431,21 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [
+   {
+    "title": "British Museum",
+    "url": "https://www.britishmuseum.org/"
+   }
+  ],
+  "model3d": ""
  },
  {
   "id": "science_museum",
@@ -425,12 +474,21 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [
+   {
+    "title": "Science Museum",
+    "url": "https://www.sciencemuseum.org.uk/"
+   }
+  ],
+  "model3d": ""
  },
  {
   "id": "mann",
@@ -460,12 +518,21 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [
+   {
+    "title": "Museo Archeologico Nazionale di Napoli",
+    "url": "https://mann-napoli.it/"
+   }
+  ],
+  "model3d": ""
  },
  {
   "id": "tesla_museum",
@@ -494,12 +561,16 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "invalides",
@@ -528,12 +599,21 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [
+   {
+    "title": "Musée de l’Armée",
+    "url": "https://www.musee-armee.fr/"
+   }
+  ],
+  "model3d": ""
  },
  {
   "id": "gpo",
@@ -563,12 +643,16 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "glastonbury",
@@ -601,12 +685,22 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "subtype": "ruins",
+  "links": [
+   {
+    "title": "Glastonbury Abbey",
+    "url": "https://www.glastonburyabbey.com/"
+   }
+  ],
+  "model3d": ""
  },
  {
   "id": "tintagel",
@@ -636,12 +730,22 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "subtype": "ruins",
+  "links": [
+   {
+    "title": "English Heritage · Tintagel Castle",
+    "url": "https://www.english-heritage.org.uk/visit/places/tintagel-castle/"
+   }
+  ],
+  "model3d": ""
  },
  {
   "id": "rouen",
@@ -671,12 +775,17 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "subtype": "other",
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "domus",
@@ -705,12 +814,17 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "subtype": "ruins",
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "pella",
@@ -740,12 +854,17 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "subtype": "ruins",
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "abusimbel",
@@ -774,12 +893,17 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "subtype": "grotto",
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "mibu",
@@ -808,12 +932,17 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "subtype": "building",
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "honnoji",
@@ -842,12 +971,17 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "subtype": "modern",
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "reigando",
@@ -876,12 +1010,17 @@
   "approx": true,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "subtype": "grotto",
+  "links": [],
+  "model3d": ""
  },
  {
   "id": "kurama",
@@ -910,11 +1049,16 @@
   "approx": false,
   "img": {
    "anime": "",
-   "real": ""
+   "real": "",
+   "art": ""
   },
   "credit": {
    "anime": "",
-   "real": ""
-  }
+   "real": "",
+   "art": ""
+  },
+  "subtype": "building",
+  "links": [],
+  "model3d": ""
  }
 ]
