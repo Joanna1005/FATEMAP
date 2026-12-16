@@ -4,10 +4,11 @@
   "kind": "real",
   "place": "british_museum",
   "chars": [
-   "gil",
-   "enkidu"
+   "gil"
   ],
   "works": [
+   "fsn",
+   "fz",
    "fgo",
    "fsf"
   ],
@@ -18,18 +19,23 @@
    "en": "The Flood Tablet (Epic of Gilgamesh, Tablet XI)"
   },
   "desc": {
-   "zh": "出土于尼尼微亚述巴尼拔图书馆的公元前 7 世纪楔形文字泥板，记载《吉尔伽美什史诗》中的洪水故事。",
-   "tw": "出土於尼尼微亞述巴尼拔圖書館的公元前 7 世紀楔形文字泥板，記載《吉爾伽美什史詩》中的洪水故事。",
-   "ja": "ニネヴェのアッシュルバニパル図書館から出土した紀元前7世紀の粘土板で、ギルガメシュ叙事詩の洪水物語を記す。",
-   "en": "A 7th-century BC cuneiform tablet from Ashurbanipal’s library at Nineveh, telling the flood story of the Epic of Gilgamesh."
+   "zh": "出土于Ashurbanipal’s library的公元前 7 世纪楔形文字泥板，记载《吉尔伽美什史诗》中的洪水故事。由于这段故事和后来圣经中《诺亚方舟》的核心内容极为相似，目前学者猜测可能《诺亚方舟》的故事也参考了洪水泥板中的剧情内容。\n故事主要讲述神明为了惩罚人类而引发了一场大洪水，但神明Ea却让乌特纳庇什提姆和他的家人们建造一艘大船，和所有的飞禽走兽在洪水期间躲在里面。等待洪灾六天后洪水散去，在船中的乌特纳庇什提姆成为这场浩劫中唯一幸存者。事后，乌特纳庇什提姆走出方舟，并向众神献祭。众神因他成功逃过洪水而感到愤怒，但在神明Ea的调解和求情下，最终赐予他神圣的地位，并允许他居住在幼发拉底河的河口。根据《吉尔伽美什史诗》的后续剧情，我们可以合理猜测乌特纳庇什提姆获得的权能是“如神明般永久的寿命”。这也就是后来吉尔伽美什为求不死而找到乌特纳庇什提姆的原因。\n本块泥板在大英博物馆和FGO的联动中作为代表文物出现过。",
+   "tw": "出土於亞述巴尼拔圖書館（Ashurbanipal’s Library）的西元前7世紀楔形文字泥板，記載了《吉爾伽美什史詩》中的洪水故事。由於這段故事與後來《聖經》中「諾亞方舟」故事的核心內容極為相似，部分學者推測，諾亞方舟的故事可能受到了洪水泥板所記載的敘事影響。\n\n故事主要講述眾神為了懲罰人類而引發了一場大洪水，但神明埃阿（Ea）卻指示烏特納庇什提姆建造一艘大船，讓他與家人及各種飛禽走獸在洪水期間躲避於船中。經過六天的洪災，洪水逐漸退去，烏特納庇什提姆及船上的其他生命得以在這場浩劫中倖存。\n\n事後，烏特納庇什提姆走出方舟，並向眾神獻祭。眾神因他成功逃過洪水而感到憤怒，但在神明埃阿的調解與求情下，最終賜予他神聖的地位，並允許他居住在幼發拉底河的河口。根據《吉爾伽美什史詩》的後續情節，可以合理推測烏特納庇什提姆所獲得的權能為「如神明般永恆的生命」。這也正是後來吉爾伽美什為了尋求不死之法而踏上尋找烏特納庇什提姆之旅的原因。\n\n本塊泥板曾在大英博物館與《Fate/Grand Order》的聯動活動中作為代表性文物登場。",
+   "ja": "アッシュルバニパルの図書館（Ashurbanipal’s Library）から出土した紀元前7世紀の楔形文字粘土板であり、『ギルガメシュ叙事詩』における大洪水の物語が記されている。この物語は、後世の『聖書』に登場する「ノアの方舟」の物語と主要な内容が極めて類似していることから、一部の研究者は、ノアの方舟の物語がこの洪水粘土板に記された伝承の影響を受けた可能性があると考えている。\n\n物語では、神々が人類を罰するために大洪水を引き起こす。しかし、神エア（Ea）はウトナピシュティムに巨大な船を建造するよう指示し、彼とその家族、そしてさまざまな鳥獣を洪水から避難させた。六日間にわたる洪水の後、水は次第に引き、ウトナピシュティムと船に乗っていた他の生命は、この大災害を生き延びた。\n\nその後、ウトナピシュティムは方舟から出て、神々に供物を捧げた。神々は彼が洪水を生き延びたことに怒りを示したが、神エアの仲裁と取りなしによって、最終的に彼に神聖な地位を授け、ユーフラテス川の河口に住むことを許した。『ギルガメシュ叙事詩』のその後の展開から、ウトナピシュティムに授けられた権能は「神々のような永遠の命」であったと考えられる。これこそが、後にギルガメシュが不死を求め、ウトナピシュティムを訪ねる旅に出た理由である。\n\n本粘土板は、大英博物館と『Fate/Grand Order』のコラボレーション企画において、代表的な文化遺物の一つとして紹介された。",
+   "en": "Dating to the 7th century BCE, this cuneiform clay tablet was discovered in the Library of Ashurbanipal and records the story of the Great Flood from the Epic of Gilgamesh. Due to the striking similarities between this narrative and the later biblical account of Noah's Ark, some scholars have suggested that the story of Noah's Ark may have been influenced by the flood tradition recorded on this tablet.\n\nThe story recounts how the gods unleashed a great flood to punish humanity. However, the god Ea instructed Utnapishtim to construct an enormous vessel in which he, his family, and various species of birds and animals could take refuge during the flood. After six days of devastation, the floodwaters gradually receded, allowing Utnapishtim and the other living beings aboard the vessel to survive the catastrophe.\n\nAfterwards, Utnapishtim emerged from the ark and made offerings to the gods. Although the gods were angered by his survival, through the intercession of Ea, they eventually granted him divine honours and permitted him to dwell at the mouth of the Euphrates River. Based on the subsequent narrative of the Epic of Gilgamesh, it can reasonably be inferred that the divine power bestowed upon Utnapishtim was eternal life, akin to that of the gods. This was precisely why Gilgamesh later embarked on a journey to find Utnapishtim in his quest for immortality.\n\nThis tablet was featured as one of the representative historical artefacts in a collaboration between the British Museum and Fate/Grand Order."
   },
-  "links": [],
+  "links": [
+   {
+    "title": "",
+    "url": "https://www.britishmuseum.org/collection/object/W_K-3375"
+   }
+  ],
   "model3d": "",
   "img": {
-   "art": ""
+   "art": "images/relics-flood-art-mxqpx7st.jpg"
   },
   "credit": {
-   "art": ""
+   "art": "The British Museum"
   }
  },
  {
