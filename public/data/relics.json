@@ -348,5 +348,40 @@
   "credit": {
    "art": ""
   }
+ },
+ {
+  "id": "hge",
+  "kind": "real",
+  "name": {
+   "zh": "胡姆巴巴，吉尔伽美什和恩齐都",
+   "tw": "洪巴巴、吉爾伽美什與恩奇都",
+   "ja": "フンババ、ギルガメシュとエンキドゥ",
+   "en": "Humbaba, Gilgamesh and Enkidu"
+  },
+  "desc": {
+   "zh": "一块用来展示吉尔伽美什和恩齐都斩杀胡姆巴巴的泥板",
+   "tw": "一塊描繪吉爾伽美什與恩奇都斬殺洪巴巴場景的泥板。",
+   "ja": "ギルガメシュとエンキドゥがフンババを討ち倒す場面を描いた粘土板。",
+   "en": "A clay tablet depicting Gilgamesh and Enkidu slaying Humbaba."
+  },
+  "place": "british_museum",
+  "chars": [
+   "gil",
+   "enkidu"
+  ],
+  "works": [
+   "fsn",
+   "fz",
+   "fgo",
+   "fsf"
+  ],
+  "img": {
+   "art": "images/relics-hge-art-mxqpb5j4.jpg"
+  },
+  "credit": {
+   "art": "From editor"
+  },
+  "model3d": "",
+  "links": []
  }
 ]
