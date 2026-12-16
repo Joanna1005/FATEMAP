@@ -1,7 +1,7 @@
 import { client, GitHubError } from './github.js';
 import { GITHUB_REPO, GITHUB_BRANCH, COLLECTIONS } from './config.js';
 import { LANGS } from './i18n.js';
-import { esc, store, clone } from './util.js';
+import { esc, store, clone, localImg, imgSrc } from './util.js';
 
 const CLASSES = ['Saber', 'Archer', 'Lancer', 'Rider', 'Caster', 'Assassin', 'Berserker', 'Ruler', 'Avenger', 'Alter Ego', 'Moon Cancer', 'Foreigner', 'Pretender', 'Shielder', 'Beast', 'master'];
 
@@ -167,7 +167,7 @@ export function createAdmin(app) {
       case 'bool':
         return `<label class="ck"><input type="checkbox" id="${id}" ${o[f.key] ? 'checked' : ''}>${esc(tr(f.label))}</label>`;
       case 'image': {
-        const v = getPath(o, f.key), src = st.previews[f.key] || v;
+        const v = getPath(o, f.key), src = st.previews[f.key] || imgSrc(v);
         return `<fieldset><legend>${esc(tr(f.label))}</legend><div class="imgs one"><figure><div class="fr">${src ? `<img src="${esc(src)}" alt="">` : esc(tr('pending'))}</div></figure></div>
         <label for="${id}">${esc(tr('upload'))}</label><input type="file" id="${id}" accept="image/*" data-img="${f.key}">
         ${v ? `<div class="bar"><button type="button" class="btn o" data-a="rmimg" data-k="${f.key}">${esc(tr('removeImg'))}</button></div>` : ''}
@@ -327,6 +327,7 @@ export function createAdmin(app) {
       const path = `images/${st.coll}-${st.item.id || 'new'}-${slot}-${Date.now().toString(36)}.jpg`;
       st.pending[key] = { path, bytes };
       st.previews[key] = URL.createObjectURL(new Blob([bytes], { type: 'image/jpeg' }));
+      localImg.set(path, st.previews[key]);
       setPath(st.item, key, path);
       render();
     } catch { say('Image could not be read'); }

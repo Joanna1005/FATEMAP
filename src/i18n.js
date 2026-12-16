@@ -83,6 +83,7 @@ const extra = {
   linksField: L('详细资料网站（每行一条：标题 | 网址）', '詳細資料網站（每行一條：標題 | 網址）', '詳細資料のサイト（1行に1件：タイトル | URL）', 'Detail websites (one per line: title | URL)'),
   linksNote: L('填写博物馆官网、文物介绍页等可靠的第三方资料。网址需以 https:// 或 http:// 开头。', '填寫博物館官網、文物介紹頁等可靠的第三方資料。網址需以 https:// 或 http:// 開頭。', '博物館の公式サイトや文物の解説ページなど、信頼できる外部資料を入力してください。URL は https:// か http:// で始めます。', 'Add reliable third-party pages such as museum sites or artifact pages. URLs must start with https:// or http://.'),
   badLink: L('链接格式不正确', '連結格式不正確', 'リンクの形式が正しくありません', 'Link format is wrong'),
+  imgPending: L('图片已提交，网站更新后（约 1–3 分钟）显示', '圖片已提交，網站更新後（約 1–3 分鐘）顯示', '画像は送信済みです。サイト更新後（約1〜3分）に表示されます', 'Image committed; it appears once the site updates (1–3 min)'),
   external: L('外部网站', '外部網站', '外部サイト', 'External site'),
 };
 

@@ -1,4 +1,4 @@
-import { esc } from './util.js';
+import { esc, imgSrc } from './util.js';
 
 // Default line drawings, one per category, used when no custom 2D illustration is uploaded.
 // All drawn in a 160×160 box with stroke only, so they take the card's line colour.
@@ -37,7 +37,7 @@ export const artKey = (p) => (p.type === 'site' ? p.subtype || 'other' : p.type)
 export function artFrame(o, key, { big = false } = {}) {
   const img = o.img?.art;
   const inner = img
-    ? `<img src="${esc(img)}" alt="">`
+    ? `<img src="${esc(imgSrc(img))}" alt="">`
     : `<svg viewBox="0 0 160 160" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${DRAW[key] || DRAW.other}</g></svg>`;
   return `<div class="art${big ? ' big' : ''}"><span class="cb tl"></span><span class="cb br"></span>${inner}</div>`;
 }

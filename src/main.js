@@ -1,7 +1,7 @@
 import './style.css';
 import { makeT, HTML_LANG, UI } from './i18n.js';
 import { artFrame, artKey, coord } from './art.js';
-import { esc, store, today, rng, shuffle } from './util.js';
+import { esc, store, today, rng, shuffle, imgSrc } from './util.js';
 import { COLLECTIONS } from './config.js';
 import { createMap } from './map.js';
 import { createAdmin } from './admin.js';
@@ -120,7 +120,7 @@ function popupHtml(p) {
   return `<div class="ak">${artFrame(p, artKey(p))}
   <div class="akb"><p class="code">${esc(p.id.toUpperCase())} / ${esc(coord(p.lat, p.lng))}</p>
   <h4>${esc(tx(p.name))}</h4><div class="bdg">${badges(p)}</div>
-  ${photo ? `<div class="ph"><img src="${esc(photo)}" alt=""></div>` : ''}
+  ${photo ? `<div class="ph"><img src="${esc(imgSrc(photo))}" alt=""></div>` : ''}
   <div class="tags">${tags}</div>
   <a class="btn go" href="${linkTo('place', p.id)}">${esc(tr('detailBtn'))} ›</a><p class="note">${esc(tr('dblHint'))}</p></div></div>`;
 }
@@ -128,7 +128,7 @@ const rowR = (r) => `<a class="row" href="${linkTo('relic', r.id)}"><span class=
 const rowC = (c) => `<a class="row" href="${linkTo('char', c.id)}"><span class="badge cls">${esc(clsLabel(c))}</span><span><b>${esc(tx(c.name))}</b></span></a>`;
 const rowW = (w) => `<a class="row" href="${linkTo('work', w.id)}"><span><b>${esc(tx(w.name))}</b></span></a>`;
 const rows = (a) => `<div class="rows">${a.join('')}</div>`;
-const fig = (src, cap, credit) => `<figure><div class="fr">${src ? `<img src="${esc(src)}" alt="${esc(cap)}" loading="lazy">` : esc(tr('pending'))}</div><figcaption>${esc(cap)}${credit ? ` · ${esc(tr('credit'))}: ${esc(credit)}` : ''}</figcaption></figure>`;
+const fig = (src, cap, credit) => `<figure><div class="fr">${src ? `<img src="${esc(imgSrc(src))}" alt="${esc(cap)}" loading="lazy">` : esc(tr('pending'))}</div><figcaption>${esc(cap)}${credit ? ` · ${esc(tr('credit'))}: ${esc(credit)}` : ''}</figcaption></figure>`;
 const head = (badge, title, key) => `<div class="hd"><div>${badge}<h2>${esc(title)}</h2></div><div class="acts">${shareBtn()}${key ? favBtn(key) : ''}</div></div>`;
 
 function vPlace(p) {
@@ -286,6 +286,14 @@ panel.addEventListener('input', (e) => {
 $('lang').addEventListener('change', (e) => { lang = e.target.value; store.set('lang', lang); renderStatic(); });
 window.addEventListener('hashchange', () => { track(); if (isAdmin()) admin.resume(); render(); if (route().tab === 'search') $('q')?.focus(); });
 window.addEventListener('resize', () => map.invalidate());
+// an image that isn't on the server yet (site still rebuilding) gets a note instead of a broken icon
+document.addEventListener('error', (e) => {
+  const img = e.target;
+  if (img.tagName !== 'IMG' || !img.closest('.fr, .art, .ph')) return;
+  const note = document.createElement('span');
+  note.className = 'imgwait'; note.textContent = tr('imgPending');
+  img.replaceWith(note);
+}, true);
 
 /* ---------- boot ---------- */
 const app = { data, tr, tx, panel, map, isAdmin, rerender: render, reload: load };

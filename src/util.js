@@ -14,3 +14,8 @@ export function rng(str) {
 }
 export function shuffle(a, r) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 export const clone = (o) => JSON.parse(JSON.stringify(o));
+
+// Images uploaded in this tab are committed to GitHub but only served once the site has been rebuilt
+// (1–3 minutes). Until then, show them from the local copy.
+export const localImg = new Map();
+export const imgSrc = (p) => localImg.get(p) || p;

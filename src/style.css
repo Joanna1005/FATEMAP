@@ -152,3 +152,4 @@ figcaption{font-size:13px;color:var(--mute);margin-top:4px}
 .f input[type=url]{width:100%;font-size:16px;min-height:42px;border:1px solid var(--line);border-radius:6px;padding:6px 10px;background:var(--bg);color:var(--ink)}
 @media(max-width:600px){.subs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}.subs .chip{flex:none}}
 @media(max-width:480px){.akb .note,.akb .code{display:none}.ak .art{width:96px}.akd .art.big{width:110px}.akb h4{font-size:18px}}
+.imgwait{font-size:13px;color:var(--mute);text-align:center;padding:8px}.art .imgwait{color:#ece6e2}
