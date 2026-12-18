@@ -1078,7 +1078,12 @@
   },
   "lat": 48.86106,
   "lng": 2.33593,
-  "works": [],
+  "works": [
+   "fsn",
+   "fz",
+   "fgo",
+   "fsf"
+  ],
   "chars": [
    "gil",
    "enkidu",
