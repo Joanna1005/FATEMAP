@@ -400,17 +400,17 @@
   "kind": "real",
   "name": {
    "zh": "献给吉尔伽美什的权杖头",
-   "tw": "",
-   "ja": "",
+   "tw": "獻給吉爾伽美什的權杖頭",
+   "ja": "ギルガメシュに奉納された王笏の頭部",
    "en": "Masse d'armes vouée à Gilgamesh"
   },
   "desc": {
-   "zh": "",
-   "tw": "",
-   "ja": "",
-   "en": ""
+   "zh": "这件文物表面刻有苏美尔语楔形文字，根据卢浮宫官方对于铭文的解释，可以翻译为“由拉格什官员乌尔敦（Urdun）献给吉尔伽美什——昔日的乌鲁克国王，后被尊奉为神明。”通过铭文可以直接确认他和吉尔伽美什的关系。在古美索不达米亚文明中，这枚石锤头可以象征权力，力量，统治地位，甚至宗教供奉物。虽说闪大哥在生前拼尽全力追求永生，但在《吉尔伽美什史诗》之外，在苏美尔神话体系中的金闪闪作为神明是冥界的神明，甚至是亡者的审判官。",
+   "tw": "這件文物的表面刻有蘇美爾語楔形文字。根據羅浮宮官方對於銘文的解釋，其內容可翻譯為：「由拉格什官員烏爾敦（Urdun）獻給吉爾伽美什——昔日的烏魯克國王，後被尊奉為神明。」透過這段銘文，可以直接確認這件文物與吉爾伽美什之間的關聯。\n\n在古美索不達米亞文明中，這類石製錘頭可以象徵權力、力量與統治地位，亦可作為宗教供奉物。\n\n雖說閃大哥在生前拼盡全力追求永生，但在《吉爾伽美什史詩》之外，蘇美爾神話體系中的金閃閃卻被尊奉為冥界的神明，甚至是亡者的審判官。",
+   "ja": "この遺物の表面には、シュメール語の楔形文字による銘文が刻まれている。ルーヴル美術館による公式の解説によれば、その銘文は「ラガシュの官吏ウルドゥン（Urdun）が、かつてのウルクの王であり、後に神として崇拝されたギルガメシュに奉納したもの」と訳すことができる。この銘文から、本遺物とギルガメシュとの直接的な関係を確認することができる。\n\n古代メソポタミア文明において、このような石製のメイスヘッドは、権力や力、支配者としての地位を象徴するだけでなく、宗教的な奉納品としても用いられていた。\n\n生前は不死を求めて全力を尽くしたギルガメシュだが、『ギルガメシュ叙事詩』の物語を離れてシュメール神話に目を向けると、我らが金ピカの王は冥界の神として崇拝され、さらには死者を裁く審判者でもあった。",
+   "en": "The surface of this artefact bears an inscription in Sumerian cuneiform. According to the Louvre's official interpretation, the inscription can be translated as: \"Dedicated by Urdun, an official of Lagash, to Gilgamesh — the former king of Uruk, who was later worshipped as a god.\" The inscription directly establishes the connection between this artefact and Gilgamesh.\n\nIn ancient Mesopotamian civilisation, a stone macehead of this kind could symbolise authority, strength and sovereignty, as well as serve as a religious offering.\n\nAlthough Gilgamesh devoted himself to the pursuit of immortality during his lifetime, beyond the narrative of the Epic of Gilgamesh, our golden king was revered in Sumerian mythology as a deity of the underworld and even as a judge of the dead."
   },
-  "place": null,
+  "place": "louvre",
   "chars": [
    "gil"
   ],
@@ -421,12 +421,17 @@
    "fsf"
   ],
   "img": {
-   "art": ""
+   "art": "images/relics-mhdg-art-mxtj4po6.jpg"
   },
   "credit": {
-   "art": ""
+   "art": "Louvre"
   },
   "model3d": "",
-  "links": []
+  "links": [
+   {
+    "title": "",
+    "url": "https://collections.louvre.fr/en/ark:/53355/cl010162337"
+   }
+  ]
  }
 ]
