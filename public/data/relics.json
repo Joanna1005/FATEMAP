@@ -433,5 +433,44 @@
     "url": "https://collections.louvre.fr/en/ark:/53355/cl010162337"
    }
   ]
+ },
+ {
+  "id": "hml",
+  "kind": "real",
+  "name": {
+   "zh": "驯服狮子的英雄巨型浮雕",
+   "tw": "馴服獅子的英雄",
+   "ja": "ライオンを手なずける英雄",
+   "en": "Hero Mastering a Lion"
+  },
+  "desc": {
+   "zh": "这是一座高5米的巨型浮雕，画面展现了君主轻松驯服一只狮子。虽然没有明确证据点名这位君主是谁，但学界普遍猜测是闪大哥。这座浮雕也是最经典的金闪闪形象（学问猫的画风极有可能参考了这座雕像～）",
+   "tw": "這是一座高達 5 米的巨型浮雕，畫面展現了一位君主輕鬆馴服一隻獅子的場景。雖然目前尚無明確證據證實這位君主的身份，但學界普遍推測其為吉爾伽美什。這座浮雕也是吉爾伽美什最具代表性的形象之一。",
+   "ja": "これは高さ5メートルにも及ぶ巨大な浮彫（レリーフ）であり、君主がいとも容易くライオンを手なずける姿が描かれている。この君主の正体を特定する明確な証拠はないものの、研究者の間ではギルガメッシュであると広く推測されている。この浮彫は、ギルガメッシュを象徴する最も代表的な図像の一つでもある。",
+   "en": "This monumental relief stands five metres tall and depicts a ruler effortlessly taming a lion. Although there is no definitive evidence confirming the ruler’s identity, he is widely believed by scholars to represent Gilgamesh. This relief is also one of the most iconic depictions of Gilgamesh."
+  },
+  "place": "louvre",
+  "chars": [
+   "gil"
+  ],
+  "works": [
+   "fsn",
+   "fz",
+   "fgo",
+   "fsf"
+  ],
+  "img": {
+   "art": "images/relics-hml-art-mxtjivcc.jpg"
+  },
+  "credit": {
+   "art": "Louvre"
+  },
+  "model3d": "",
+  "links": [
+   {
+    "title": "",
+    "url": "https://www.louvre.fr/en/explore/the-palace/the-palace-of-sargon-ii"
+   }
+  ]
  }
 ]
