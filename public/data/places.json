@@ -1060,5 +1060,43 @@
   "subtype": "building",
   "links": [],
   "model3d": ""
+ },
+ {
+  "id": "louvre",
+  "type": "museum",
+  "name": {
+   "zh": "卢浮宫",
+   "tw": "",
+   "ja": "",
+   "en": "Louvre"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  },
+  "lat": 48.86106,
+  "lng": 2.33593,
+  "works": [],
+  "chars": [
+   "gil",
+   "enkidu",
+   "jeanne"
+  ],
+  "fan": false,
+  "approx": false,
+  "img": {
+   "anime": "",
+   "real": "",
+   "art": ""
+  },
+  "credit": {
+   "anime": "",
+   "real": "",
+   "art": ""
+  },
+  "model3d": "",
+  "links": []
  }
 ]
