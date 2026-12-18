@@ -394,5 +394,39 @@
     "url": "https://www.britishmuseum.org/collection/object/W_1868-0616-1"
    }
   ]
+ },
+ {
+  "id": "mhdg",
+  "kind": "real",
+  "name": {
+   "zh": "献给吉尔伽美什的权杖头",
+   "tw": "",
+   "ja": "",
+   "en": "Masse d'armes vouée à Gilgamesh"
+  },
+  "desc": {
+   "zh": "",
+   "tw": "",
+   "ja": "",
+   "en": ""
+  },
+  "place": null,
+  "chars": [
+   "gil"
+  ],
+  "works": [
+   "fsn",
+   "fz",
+   "fgo",
+   "fsf"
+  ],
+  "img": {
+   "art": ""
+  },
+  "credit": {
+   "art": ""
+  },
+  "model3d": "",
+  "links": []
  }
 ]
